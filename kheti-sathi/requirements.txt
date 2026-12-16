@@ -1,0 +1,10 @@
+google-adk[extensions]
+litellm
+mcp==1.30.0
+httpx
+python-dotenv
+fastapi
+uvicorn
+apscheduler
+pytest
+pytest-asyncio

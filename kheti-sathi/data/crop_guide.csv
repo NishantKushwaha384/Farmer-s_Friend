@@ -1,0 +1,859 @@
+crop,problem,symptoms,safe_action,escalate
+tomato,early_blight,"brown spots on leaves, yellow rings, lower leaves","Remove badly affected leaves, improve airflow, avoid overhead watering, and consult agriculture office for chemical options.",true
+tomato,late_blight,"dark water-soaked patches, pale leaf lesions, rapid wilting","Remove affected plants, keep foliage dry, improve spacing, and consult agriculture office for chemical options.",true
+tomato,leaf_curl,"leaves curl upward, stunted growth, yellow veins","Remove badly affected plants, clean tools, and control nearby weeds, and consult agriculture office for chemical options.",true
+tomato,aphids,"sticky leaves, tiny green insects, curled shoots","Wash pests off leaves with water and introduce or preserve natural predators, and consult agriculture office for chemical options.",true
+tomato,blossom_end_rot,"dark sunken fruit ends, dry fruit bottoms","Maintain even watering and add mulch to reduce moisture stress, and consult agriculture office for chemical options.",true
+tomato,nutrient_deficiency,"pale leaves, weak growth, lower leaves yellow","Check soil drainage and seek a local soil test before adding fertilizer, and consult agriculture office for chemical options.",true
+tomato,fruit_worm,"holes in fruit, caterpillars, damaged fruit","Remove affected fruit and handpick visible caterpillars, and consult agriculture office for chemical options.",true
+tomato,powdery_mildew,"white powder on leaves, leaf yellowing","Remove affected leaves and improve airflow, and consult agriculture office for chemical options.",true
+potato,early_blight,"small brown leaf spots, concentric rings, lower leaf damage","Remove affected foliage and improve crop spacing, and consult agriculture office for chemical options.",true
+potato,late_blight,"dark lesions on leaves, white growth below leaves, tuber rot","Remove infected plants promptly, keep foliage dry, and consult agriculture office for chemical options.",true
+potato,aphids,"sticky leaves, small insects, curled leaves","Wash leaves with water and encourage natural predators, and consult agriculture office for chemical options.",true
+potato,leaf_roll,"rolled leaves, stiff upright shoots, purple leaf edges","Remove heavily affected plants and use clean seed potato, and consult agriculture office for chemical options.",true
+potato,tuber_moth,"holes in tubers, tunnels, damaged storage potatoes","Remove damaged tubers and improve storage hygiene, and consult agriculture office for chemical options.",true
+potato,blackleg,"black stem base, wilting, rotting seed tuber","Remove affected plants and use certified clean seed, and consult agriculture office for chemical options.",true
+apple,aphids,"aphids, attack of wooly aphid in apple orchards",the farmer was advised to if the infestation is more then he can go for the spray of chlorpyriphos 20 ec @ 1ml per liter of water but if the infestation is not severe then he should not go for the spray.,true
+apple,brown_rust,"brown rust, rusting in apple",the farmer was advised to spray wettable sulpher 7 gram + boric acid 1 gram +kaolin 2 gram per liter of water.,true
+apple,brown_spot,brown spot in apple,spray mancozeb @ 600 gm / 200 liter of water.,true
+apple,canker,canker in apple,Spray with copper oxy-chloride @ 600 gm /200 liter of water .,true
+apple,caterpillar,caterpillar in apple,Spray Cypermethrin @ 1 ml per litre of water in apple.,true
+apple,collar_rot,collar rot problem in apple tree,Apply Bordeaux Paste on Infected area of Apple tree,true
+apple,flower_drop,"flower drop, fruit drop in apple trees",Spray planofix 1 ml in 4.5 litre of water.,true
+apple,leaf_blight,"leaf blight, blight in apple",Control of blight in apple : Spray Cabrio top (Metiram + Pyraclostrobin) @ 300 gram per 200 litres of water.,true
+apple,leaf_curl,leaf curl in apple,Spray Blitox (Copper oxychloride) @ 600 gram per 200 litre of water in apple against leaf curl.,true
+apple,leaf_miner,preventive spray for leaf miner in apple orchards,the farmer was advised that there is no specific spray recommended for the purpose but it was advised to spray urea for leaf fall which also removes the innoculum of diseases as well.,true
+apple,leaf_spot,"leaf spot, black spots in leaves of apple plant",spray carbendazim @ 2 gram in 1 liter of water,true
+apple,mites,"mites, the query regarding mite infestation in apple orchard",It is advised to the farmer If population is more than 10 mites per leaf the spray Fenazaquin 10 EC (40 ml) or Spiromesifen 22.9 SC (40 ml)in 100 ltrs of water.,true
+apple,mosaic_virus,"mosaic virus, mosaic in apple tree",spray imidacloprid @ 3ml/10 ltrs of water,true
+apple,powdery_mildew,"how to control scab, powdery mildew and core rot in apple",spray mancozeb @ 600gm in 200 liters of water.,true
+apple,root_rot,root rot in apple,drenching of carbendazim@2g/1 litre of water,true
+apple,scab,apple scab disease,Recommended to spray Carbendazim 50 WP @ 200 g per 200 litre of water per 1 acre of land,true
+apple,shoot_borer,"shoot borer, root borer in apple",Drenching of Chlorpyriphos @3ml / litter water .,true
+apple,stem_borer,problem of stem borer in apple trees,spray the tree bores with kerosene oil and close them with cotton paddings followed by wet mud .,true
+apple,thrips,thrips problem in apple,spray neem oil @ 3 ml/liter of water,true
+apple,weed_management,"weed management, how to control weeds in apple orchard",In apple orchard spray of Glyphosate @ 4 ml / liter of wate to control weeds.,true
+apple,wilt,wilting of leaf in apple plant,Recommended to spray SAAF (Carbendazim 12% + Mancozeb 63%) @ 400gm with 200 liter of water per acre for control of wilting of leaf in apple plant.,true
+apple,yellowing_deficiency,"yellowing deficiency, yellowing of apple leaves","farmer is recommended that yellowing of leaves is due to reaction of captan + hmo , that is done 20 days back .",true
+banana,anthracnose,anthracnose in banana,SPRAY CHLOROTHALONIL 75% WP @ 2 GM / LIT OF WATER.,true
+banana,aphids,aphids in banana,Recommended to spray Dimethoate 30%ec(Rogor)2ml in 1 liter water to control Aphids in Banana,true
+banana,brown_rust,"brown rust, fruit rust thrips in banana",SPRAY THIAMETHOXAM 25% WG @ 1 GM / 2 LIT OF WATER.,true
+banana,caterpillar,asked about management of leaf eating caterpillar in banana,It is suggested to spray Quinalphos 1.5ml per one litre of water,true
+banana,cutworm,banana cutworm management,Recommended for Spray chlorpyriphos 2ml / lit,true
+banana,flower_drop,how to control flower drop problem in banana crop,Recommended for Spray Plano fix 4 to 5 Ml at 15 liter of water.,true
+banana,fruit_rot,fruit rot in banana plant,SPRAY AZOXYSTROBIN 18.2% + DIFENOCONAZALE 11.4 % SC @ 1 ML / LITER OF WATER .,true
+banana,leaf_blight,leaf blight in banana,Recommended to soil drench with SAAF (Carbendazim- 12% + Mancozeb - 63% ) @ 600 g per 200 litre of water per 1 acre of land (3 g in 1 Litre water) to control Leaf blight in banana,true
+banana,leaf_curl,aphid( bunchy top - leaf curl ) in banana plant,SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 5 LIT OF WATER.,true
+banana,leaf_spot,sigatoka leaf spot in banana,SPRAY COPPER HYDROXIDE 77 % WP @ 2 GM / LIT OF WATER.,true
+banana,mealy_bug,mealy bug in banana,Recommended for spray imidacloprid 1ml / lit of water,true
+banana,mites,erwinia rot in banana and termites in banana,Recommended to drench the root zone with Bavistin 50%wp 2gm in 1 litre water to control Erwinia rot in banana and drench the root zone with Chlorpyrifos 20%ec 3ml in 1 litre water to control Termites in banana.,true
+banana,nematode,root knot nematode control in banana,recommended for Apply carbofuran 40 g/tree,true
+banana,root_rot,root rot in banana,Recommended to drench with copper oxychloride @ 4g per litre of water,true
+banana,shoot_borer,shoot borer in banana,SPRAY CARTAP HYDROCHLORIDE 50% SP @ 1 GM/LIT. OF WATER,true
+banana,stem_borer,stem borer in banana,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER,true
+banana,sucking_pests,sucking pests on banana,RECOMMENDED TO SPRAY ACEPHATE 300 GRAMS/ 200 LITERS OF WATER / ACRE,true
+banana,thrips,thrips in banana,SPRAY TRIDIMEFON 25% WP @ 1.5 GM / 2 LITER OF WATER .,true
+banana,weed_management,"weed management, post emergence weed control in banana",recommended for spray diuron 600g/ac,true
+banana,weevil,asked about management of pseudostem weevil in banana,"Recommended to remove severly affected plants. Regularly remove dried hanging leaves of the plant. In case of severe attack, spray or Quinalphos 25 EC (1.5 ml/litre of water) with nozzle directed to the leaf axils and bore holes.",true
+banana,whitefly,"whitefly, banana me white fly keet lagi hai",Micronutrients 2.5 ml/litre ka spray kare,true
+banana,wilt,panama wilt in banana,Soil drenching of Carbendazim WP@2 gm per litre of water alternated with Propiconozole @1 ml per litre around the pseudostem at bimonthly intervals,true
+banana,yellowing_deficiency,"yellowing deficiency, yellowing and drying of banana leaves",Recommended to soil drench with SAAF (Carbendazim- 12% + Mancozeb - 63% ) @ 600 g per 200 litre of water per 1 acre of land (3 g in 1 Litre water) in Banana,true
+beans,anthracnose,anthracnose in beans,Recommended to spray broad spectrum fungicide Custodia ( azoxystrobin 11% + tebuconazole 18.3 % SC ) @ 400 ml per 200 litre of water per 1 acre of land (2ml per 1litre of water).,true
+beans,aphids,aphids in beans,Recommended to spray Ulala ( Flonicamid 50 % WG ) @5 g in 15 Litre water to control Aphids in beans,true
+beans,bacterial_leaf_blight,"bacterial leaf blight, want to known about control of bacterial blight in beans",RECOMMENDED FOR SPRAY STREPTOCYCLINE 9:1 SP ( 90:10 SP) @ 1 GM / 10 LIT OF WATER.,true
+beans,brown_spot,brown spot disease in beans field,RECOMMENDED FOR SPRAY MANCOZEB 75 % WP @ 2.5 GM/LITRE OF WATER.,true
+beans,caterpillar,caterpillar insect pest management in beans,DIMETHOATE OR CHLORPYRIPHOS 20 EC @ 2 ml PER LITRE OF WATER IS RECOMMENDED.,true
+beans,chewing_pests,"chewing pests, chewing pest in bean",Recommended to spray Emamectin Benzoate 5 % SG @ 80 g per 200 litre of water per 1 acre of land (6 g per 15 Litre water),true
+beans,collar_rot,collar rot in beans,collar rot in beans-spray saaf-2gm/lit of water,true
+beans,damping_off,damping off in beans,Recommended to spray Custodia @ 25 ml per 15 lit of water to control damping off in beans,true
+beans,downy_mildew,downy mildew in beans,SPRAY CHLOROTHALONIL 75% WP @ 2 GM / LIT OF WATER,true
+beans,flower_drop,flower drop in bean,Flower drop in Bean = Recommended to spray Joom flower ( Nitrobenzene 35% v/v ) @ 260 ml per 200 litre of water per 1 acre of land,true
+beans,jassids,asked about attack of jassids in bean,Spray Admire 5 gm/15 Liter of Water(Imida 70 wp)Bayer,true
+beans,late_blight,late blight in beans,"spray dimethomorph 2gm/liter, amncozeb+ metalaxyl 2gm/ liter",true
+beans,leaf_blight,leaf blight in beans,Recommended to spray Azoxystrobin 23% SC @ 1 ml with 1 Litre of water,true
+beans,leaf_curl,leaf curl in beans,Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 65 g per 200 litre of water per 1 acre of land (5 g in 15 Litre water) in Beans,true
+beans,leaf_miner,to control of leaf miner in bean,SPRAY IMIDACHLORIPID @1ML/LIT OF WATER.,true
+beans,leaf_spot,how to control leaf spots in beans,Spray of Redomil ( Metalaxyl 8 % + Mancozeb 64 % ) @ 2.5 gram / liter of water to control leaf spots in beans.,true
+beans,mealy_bug,mealy bug in beans,SPRAY ACEPHETE @0.75 GM/LIT OF WATER.,true
+beans,mites,mites attack in beans,recommended to apply dicophol 4 gram in 1 litre of water spray.,true
+beans,mosaic_virus,"mosaic virus, information about control of bean yellow mosaic disaese",Mahodya aap dimethoate 30 % EC 400 ml /acre me 200 litre pani me milaakar spray kare.,true
+beans,nematode,nematode in beans,Control of Nematode in beans : Mix 2.4 kg Carbofuran per bigha before planting,true
+beans,powdery_mildew,powdery mildew in beans,recommended to spray sulfex-4gm/lit of water,true
+beans,root_rot,root rot in beans,Recommended to spray SAAF(carbendazim 12%+mancozeb 63%)2gm in 1 litre water to control Root rot in Beans,true
+beans,shoot_borer,"shoot borer, fruit borer in beans",Recommended to spray Emamectin Benzoate 5 % SG @ 6 gm Per 15 Litre Of Water to control Fruit borer in Beans,true
+beans,sucking_pests,"sucking pests, sucking pest management in beans",RECOMMENDED TO SPRAY ACEPHATE(ARTHIN) 300 GRAMS/ 200 LITRES OF WATER / ACRE,true
+beans,thrips,recommended to spray imidacloprid 17.8% sl 5ml+neemazole 30ml in 15litres water to control thrips in bean,Recommended to spray Imidacloprid 17.8% SL 5ml+Neemazole 30ml in 15litres water to control Thrips in Bean,true
+beans,whitefly,whitefly in beans,Recommended to spray Diafenthiuron 50%WP @ 18gm with 15 liter of water for control of Whitefly in Beans.,true
+beans,wilt,how to control bacterial wilt in beans,SPRAY STREPTAMYCIN SULPHATE AND TETRACYCLIN HYDROCHLORIDE 9:1 SP ( 90:10 SP) @ 1 GM / 6 LIT OF WATER.,true
+beans,yellowing_deficiency,"yellowing deficiency, yellowing leaves in beans",Yellowing leaves in beans-spray 19:19:19 60gram + M-45 30gram + Microlla 30ml in 15 liter water,true
+bitter_gourd,anthracnose,anthracnose management in bitter gourd,"RECOMMENDED TO SPRAY CAPTAN(CAPTAF, ESSO, CAPTAN) 500-600 GRAMS PER ACRE",true
+bitter_gourd,aphids,"aphids, aphid infestation in bitter gourd",Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 65 g per 200 litre of water per 1 acre of land (5 g in 15 Litre water) in Bitter Gourd,true
+bitter_gourd,caterpillar,caterpillar in bitter gourd,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+bitter_gourd,chewing_pests,"chewing pests, chewing pest in bitter gourd",Recommended to spray Emamectin Benzoate 5 % SG@6gm per 15 litres of water,true
+bitter_gourd,collar_rot,collar rot in bittergourd,RECOMMENDED TO DRENCH THE ROOT ZONE WITH PLANTOMYCIN 1GM+SAAF 2GM IN 1 LITRE WATER TO CONTROL COLLAR ROT IN BITTERGOURD,true
+bitter_gourd,damping_off,damping off in bitter gourd,SPRAY TEBUCONAZOLE 50% + TRIFLOXYSTROBIN 25% (75% WG) @ 1.5 GM / 2 LITER OF WATER.,true
+bitter_gourd,downy_mildew,downy mildew in bitter gourd,Recommended to spray Ridomil gold (metalaxyl 4%+mancozeb 64%)40gm+plantomycin 15gm in 15 litres water or Amistar top 15ml in 15 liters water to control Downy mildew in Bitter gourd,true
+bitter_gourd,flower_drop,flower drop in bittergourd,Recommended to spray Miraculum 15ml in 15 liters water to control flower drop in bittergourd,true
+bitter_gourd,fruit_fly,fruit fly in in bitter gourd,Recommended to apply Syngenta Alika (Lambda 9.5% + Thiamethoxam 12.6% ZC)10 ml in 15 liters water to control Fruit fly in in Bitter gourd,true
+bitter_gourd,fruit_rot,fruit rot in bitter gourd,RECOMMENDED TO SPRAY COPPER OXY CHLORIDE (BLUE COPPER) 600 GM /200 LITRES OF WATER / ACRE,true
+bitter_gourd,jassids,"jassids, jassid in bitter gourd",RECOMMENDED FOR SPRAY THIAMETHOXAM 25% WG @ 1 GM / 2.5 LIT OF WATER.,true
+bitter_gourd,leaf_blight,leaf blight in bitter gourd farmer have custodia with him,Recommended to spray broad spectrum fungicide Custodia ( azoxystrobin 11% + tebuconazole 18.3 % SC ) @ 400 ml per 200 litre of water per 1 acre of land in Bitter Gourd,true
+bitter_gourd,leaf_curl,to prevent leaf curl in bitter gourd,Recommended to spray Neem oil(Multineem) @ 3ml per liter water at an interval of 10 days as to prevent leaf curl in Bitter gourd.,true
+bitter_gourd,leaf_spot,leaf spot in bitter gourd,Leaf spot in Bitter gourd- Recommended to spray Chlorothalonil 75wp @ 400 gram per acre with 200 litres of water,true
+bitter_gourd,mites,"mites, red mite in bitter gourd",SPRAY PROPERGITES 57% EC @ 2 ML / LIT OF WATER.,true
+bitter_gourd,mosaic_virus,"mosaic virus, yellow mosaic in bitter gourd",Recommended to spray Sivanto Bayer (Flupyradifurone 17.09% SL) @ 2 ml per litre to control Yellow mosaic in bitter gourd,true
+bitter_gourd,nematode,nematode infestation in bitter gourd,Advised to apply carbofuran 3G @ 10kg per acre to control Nematode infestation in bitter gourd,true
+bitter_gourd,powdery_mildew,powdery mildew management in bittergourd,RECOMMENDED TO SPRAY KARATHANE (DINOCAP) -200ML/ACRE /200 LIT OF WATER,true
+bitter_gourd,root_rot,root rot in bitter gourd,Recommended to soil drench with SAAF (Carbendazim- 12% + Mancozeb - 63% ) @ 600 g per 200 litre of water per 1 acre of land (3 g in 1 Litre water) to control Root rot in Bitter gourd.,true
+bitter_gourd,shoot_borer,"shoot borer, fruit borer and whitefly infestation in bittergourd",Fruit borer and whitefly infestation in Bittergourd = Recommended to spray Tolfenpyrad 15% EC ( KEEFUN ) @ 400 ml per 200 litre of water per 1 acre of land,true
+bitter_gourd,stem_borer,stem borer in bitter gourd,Recommended for spray dimethoate 2ml / lit,true
+bitter_gourd,sucking_pests,"sucking pests, sucking pest management in bitter gourd","RECOMMENDED TO SPRAY DIAFENTHRIN+ACETAMIPRID (INDOFIL-OOPIRI,HERCULES) 250-300GR / 200 LITRES OF WATER /ACRE",true
+bitter_gourd,thrips,thrips management in bitter gourd,RECOMMENDED TO SPRAY FIPRONIL (REGENT) 400 ML / 200 LITRES OF WATER /ACRE,true
+bitter_gourd,weed_management,weed management in bitter gourd,Recommended to spray Quizalfop ethyl 5% EC ( Targa super ) @ 400 ml per 200 litre of water per 1 acre of land for weed management in Bitter gourd,true
+bitter_gourd,whitefly,"whitefly, white fly in bitter gourd",SPRAY FLONICAMID 50 % WG @ 1 GM / 5 LIT.OF WATER.,true
+bitter_gourd,wilt,wilting in bitter gourd,Recommended to spray Copper oxychloride 50%WP @ 600gm + Plantomycin @ 200gm with 200 liter of water per acre for control of Wilting in Bitter gourd.,true
+bitter_gourd,yellowing_deficiency,"yellowing deficiency, yellowing of lower leaves in bitter gourd",Recommended to spray Multi K (13:0:45) @ 1500 gm per 200 litre of water per 1 acre of land (100 g / 15 liter),true
+black_gram,anthracnose,anthracnose management in black gram,"RECOMMENDED TO SPRAY CAPTAN(CAPTAF, ESSO, CAPTAN) 500-600 GRAMS PER ACRE",true
+black_gram,aphids,"aphids, aphid infestation in black gram",Recommended to spray Imidachloprid 17.8SL @ 70ml per acre for controlling Aphid infestation in Black gram.,true
+black_gram,bacterial_leaf_blight,"bacterial leaf blight, tell me control of bacterial blight of urd",SPRAY OF COPPER OXICHLORIDE 45 GM + STREPTOCYCLIN 1.5 GM PER 15 LITER WATER,true
+black_gram,brown_rust,"brown rust, asked about rust in black gram",asked about rust in black gram - spray redomil gold 25 gm / 15 lit water,true
+black_gram,brown_spot,control brown spot in black gram,SPRAY CARBENDAZIM @1GM/LIT.OF WATER,true
+black_gram,caterpillar,leaf eating caterpillar in black gram,Recommended to spray Emamectin Benzoate 5 % SG @ 80 g per 200 litre of water per 1 acre of land (6 g per 15 Litre water),true
+black_gram,chewing_pests,"chewing pests, chewing pest in black gram",Recommended to spray Emamectin Benzoate 5 % SG @ 80 g per 200 litre of water per 1 acre of land (6 g per 15 Litre water) in Black Gram,true
+black_gram,cutworm,cutworm in black gram,recommended for the spray : profenophose 2 ml /lit of water,true
+black_gram,flower_drop,flower drop in black gram,Recommended to spray Planofix ( Alpha naphthyl acetic acid 4.5% SL ) @ 3ml per 15 litre of water .,true
+black_gram,fruit_fly,fruit fly in black gram,SPRAY FIPRONIL 5 % SC @ 1ML/LIT OF WATER. OR SPRAY FLUBENDIAMIDE 39.35% SC @ 1 ML / 5 LIT OF WATER. OR SPRAY CHLORANTRANILOPROLE 18.5 % SC @ 1 ML / 3 LIT OF WATER.,true
+black_gram,leaf_blight,"leaf blight, attack of blight on black gram",Attack of Blight on Black Gram --- SPRAY Carbendazim 50%WP --- 30 GRAM IN 15 LITER OF WATER,true
+black_gram,leaf_curl,leaf curl in black gram,Recommended to spray Marker ( Bifenthrin 10 % EC ) @ 400 ml per 200 litre of water per 1 acre of land - Non systemic & Broad spectrum in Black Gram,true
+black_gram,leaf_miner,leaf miner of black gram,spray of Monocrotophos 36% SL 1.5 ml/litre of water.,true
+black_gram,leaf_spot,black gram leaf spot damage,RECOMMENDED TO SPRAY CARBENDAZIM 2 GRAM / LITER WATER,true
+black_gram,mites,"mites, tell me termite control of black gram",USE CHLOROPYRIFOS 20% EC 4 LITER PER HA WITH IRRIGATION,true
+black_gram,mosaic_virus,yellow mosaic virus in black gram,Recommended to spray SLR 525/CIMAX (pyriproxyfen 5 + diafenthiuron 25 se) @ 2 ml/litre to control the vector i.e. whitefly.,true
+black_gram,powdery_mildew,powdery mildew management in black gram,RECOOMENDED TO SPRAY MICLO BUTANIL ( INDEX) 150 -200 GRAMS / 200 LITRES OF WATER / ACRE.,true
+black_gram,root_rot,tell me root rot control in urd,USE CARBENDAZIM 250 GM/ BHEEGA IN ROOT ZONE WITH IRRIGATION,true
+black_gram,shoot_borer,"shoot borer, pod borer in black gram(urd bean )",SPRAY NOVALURON 5.25% + INDOXACARB 4.5% SC @ 1.5 ML / LITER OF WATER .,true
+black_gram,stem_borer,asked about stem borer in black gram,advised to apply (quinolphos )ecalyx at the rate of 2ml per litre of water,true
+black_gram,sucking_pests,"sucking pests, black gram sucking pest management ;-",RECOMMENDED TO SPRAY FIPRONIL +IMIDACLOPRID (POLICE) 100 GRAMS/200 LITRES OF WATER /ACRE,true
+black_gram,thrips,thrips problem in black gram,Spray Imidachloprid 17.8% SL @ 70-100 ml/acre with150 liter of water,true
+black_gram,weed_management,on weed management in black gram 30 dat,NO HERBICIDES WERE NOT SPRAYING ON THAT STAGE OF CROP,true
+black_gram,whitefly,black gram whitefly's control,Recommended for spray Triazophos 40 EC(Josh)2 ml / lit of water .,true
+black_gram,wilt,farmer needs information regarding wilt disease in urd bean crop,contro of wilt attack in urd bean spray of thiophanate methyl 70 % wp 25 gram / 16 litre of water spray,true
+black_gram,yellowing_deficiency,"yellowing deficiency, tell me yellowing management in urd",SPRAY OF FERUS SULPHATE 5 GM + CITRIC ACID 1 GM PER LITER WATER,true
+bottle_gourd,aphids,how to control aphids in bottle gourd,Spray 400 ml. malathion or rogor in 200 lt. of water per acre.,true
+bottle_gourd,bacterial_leaf_blight,"bacterial leaf blight, bacterial blight in bottle gourd",SPRAY STREPTAMYCIN SULPHATE AND TETRACYCLINE HYDROCHLORIDE 9:1 SP ( 90:10 SP) @ 1 GM / 6 LIT OF,true
+bottle_gourd,blast,blast in bottle gourd,SPRAY MANCOZEB OR CARBENDAZIM 2 GRAM/LITER OF WATER,true
+bottle_gourd,brown_rust,"brown rust, leaf rust in bottlegourd",SPRAY METALAXYL + MANCOZEB (TATAMASTER) @ 45GM/15LIT WATER FOR LEAF RUST IN BOTTLEGOURD,true
+bottle_gourd,caterpillar,leaf eating caterpillar in bottle gourd,Recommended to spray Profenophos 50% EC@2ml per litre of water,true
+bottle_gourd,cutworm,cutworm in bottle gourd,APPLY MALATHION 5 % DUST @ 3 KG PER BIGHA AS BASAL DOSE,true
+bottle_gourd,downy_mildew,downy mildew management in bottle gourd,query: Downy mildew management in Bottle gourd ;answer: spray mancozeb+metalaxyl 2 g/lit of water,true
+bottle_gourd,early_blight,how to control early blight in bottle gourd,How to control Early Blight in bottle gourd? How to control Early Blight in bottle gourd-Spray 400 gm. Mencozeb in 200 lt. of water per acre.,true
+bottle_gourd,flower_drop,how to control flower dropping in bottle gourd,SPRAY ALPHA NAPTHALENE ACETIC ACID @ 1 ML / 4.5 LIT OF WATER.,true
+bottle_gourd,fruit_fly,fruit fly control information of bottle gourd,Sir aap Dimethoate 30%EC@ 2 ml/liter paani me spray karen .,true
+bottle_gourd,fruit_rot,query regarding management of fruit rot and drop in bottle gourd,AT FIRST SPRAY BORAX 6 GRAM/LITER OF WATER 3 TIMES @ 7 DAYS INTERVAL IN THE EVENING TIME. BY MAINTAINING OF 3 DAYS GAP SPRAY SAAF @ 2 G/L 3 TIMES @ 5 DAYS INTERVAL IN THE EVENING TIME IN ABSENCE OF RAIN.,true
+bottle_gourd,jassids,"jassids, jassid in bottle gourd","for control of jassid, spray 250 ml malathion 50EC in 80 litres of water per acre",true
+bottle_gourd,leaf_blight,"leaf blight, blight in bottle gourd",SPRAY METALAXYL 8% + MANCOZEB 64% (72% WP) @ 2.5 GM / LIT OF WATER.,true
+bottle_gourd,leaf_curl,and leaf curl problem in bottle gourd,spray of Quinalphos 25% EC 2ml/liter + Propiconazole 25% EC 1 ml/liter with water @200 liter/acre.,true
+bottle_gourd,leaf_miner,leaf miner damahge in bottle gourd,recommended to spray chloropyriphas 2 milli/liter,true
+bottle_gourd,leaf_spot,leaf spot of bottle gourd & early infestation of chewing pest,Recommended to spray Amistar Top (Azoxystrobin 18.2% W/W + Difenconazole 11.4%) W/W SC @ 200 ml per 200 litre of water per 1 acre of land then 2 days after spray neem oil 3ml per liter of water.,true
+bottle_gourd,mites,"mites, how to control termite in bottle gourd crop",Apply phoret 10G 6 to 7 kg at per Acer.,true
+bottle_gourd,mosaic_virus,mosaic virus infestation in bottle gourd,"DISCARD THE INFECTED PLANT PART AND SPRAY ROGOR @ 2ML/LITRE WATER,2-3 SPRAYS AT AN INTERVAL OF 5 DAYS",true
+bottle_gourd,nematode,nematode problem in bottle gourd crop,Kisan bhai aap Lauki ki fasal me Cartap hydrochloride 50% SP @ 400 gram matra + 200 liter pani me gholkar / acre ke hisab se drenching kare.,true
+bottle_gourd,powdery_mildew,powdery mildew management in bottle gourd,Recommended to spray Myclobutanil ( Nagarjuna- Index ) 150gm /acre,true
+bottle_gourd,root_rot,root rot in bottle gourd,RECOMMENDED FOR SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT OF WATER.,true
+bottle_gourd,shoot_borer,"shoot borer, fruit borer in bottle gourd",SPRAY AZADIRACHTIN 1% EC(10000 PPM ) @ 3 ML / LIT OF WATER.,true
+bottle_gourd,sucking_pests,"sucking pests, sucking pest in bottle gourd",SPRAY CHLORPYRIPHOS 50% + CYPERMETHRIN 5% (55% EC) @ 1.5 ML / LIT OF WATER.,true
+bottle_gourd,thrips,"how to control jassid, white fly,thrips in bottle gourd",spray 1000 ml nimisidin in 200 liter water per acre.,true
+bottle_gourd,whitefly,"whitefly, white fly in bottle gourd",SPRAY ACEPHATE 50% + IMIDACLOPRID 1.8% (51.8%) SP @ 2 GM / LIT OF WATER.,true
+bottle_gourd,wilt,bacterial wilt in bottle gourd,Spray Streptomycin(1ml/5 lit of water) @ 3 sprays at 5 days interval,true
+bottle_gourd,yellowing_deficiency,"yellowing deficiency, tell me about yellowing controle in bottle gourd",SPRAY OF ACEPHATE 75% SP 2 GM PER LITER WATER + MENCOJEB 2GM PAR LITAR WATER,true
+brinjal,anthracnose,fruit rot & anthracnose in brinjal,RECOMMENDED FOR SPRAY METALAXYL 8% + MANCOZEB 64% (72% WP) @ 2.5 GM / LIT OF WATER.,true
+brinjal,aphids,aphids infestation in brinjal,Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 65 g per 200 litre of water per 1 acre of land (5 g in 15 Litre water) for Aphids infestation in brinjal.,true
+brinjal,bacterial_leaf_blight,"bacterial leaf blight, bacterial blight in brinjal",SPRAY STREPTAMYCIN SULPHET AND TETRACYCLIN HYDROXICIDE 9:1 SP ( 90:10 SP) @ 1 GM / 6 LIT OF WATER.,true
+brinjal,blast,blast problem in brinjal,spray mencozeb 2 gram/liter of water,true
+brinjal,brown_rust,"brown rust, fruit brust in brinjal",RECOMENDED TO SPRAY BORON (BORAX) 4GM/LITER WATER TO CONTROLL FRUIT BRUST IN BRINJAL,true
+brinjal,caterpillar,leaf eating caterpillar in brinjal,Recommended to spray Emamectin Benzoate 5%sg 5gm in 15 liters water to control Leaf eating caterpillar in brinjal,true
+brinjal,chewing_pests,"chewing pests, chewing pest in brinjal",Recommended to spray Emamectin Benzoate 5 % SG @ 80 g per 200 litre of water per 1 acre of land (6 g per 15 Litre water),true
+brinjal,collar_rot,collar rot in brinjal,SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT OF WATER.,true
+brinjal,cutworm,tell me cutworm control in brinjal,SPRAY OF INDOXACARB 14.5% SC 1 ML PER LITER WATER,true
+brinjal,damping_off,damping off in brinjal,Recommended to spray Copper Oxychloride @ 45 g + Plantomycin @ 15 g in 15 Litre water to control Damping off in Brinjal.,true
+brinjal,downy_mildew,downy mildew in brinjal,APPLY METALAXYAL 8% + MANCOZEB 64% @ 2.5 GM/ LIT. OF WATER.,true
+brinjal,flower_drop,flower dropping management in brinjal,RECOMMENDED TO SPRAY NAPTHALIN ACETIC ACID (PLANOFIX)50 ML/ 200 LITRES OF WATER /ACRE,true
+brinjal,fruit_fly,fruit fly in brinjal,RECOMMENDED FOR SPRAY CARTAF HYDROCHLORIDE 50% SP @ 1 GM / LIT OF WATER.,true
+brinjal,fruit_rot,fruit rot in brinjal,Recommended to spray DIFENOCONAZOLE 25% EC 5ml/ 10 ltr of water,true
+brinjal,jassids,jassids in brinjal,Recommended to spray Thiamethoxam 25 WG @ 80 gm per 200 litre of water per 1 acre of land (6 g per 15 litre water)+Neem oil 1500 ppm @3ml per litre of water,true
+brinjal,leaf_blight,leaf blight in brinjal,Recommended to spray Carbendazim 12% + Mancozeb 63%WP @ 400gm per acre (2gm/liter) to control Leaf blight in Brinjal.,true
+brinjal,leaf_curl,"leaf curl, controlof leafcurling in brinjal plant",SPRAY ACEPHATE 5 % + IMIDACLOPRID 1.1 % EC @ 2.5 ML / 2 LIT OF WATER.,true
+brinjal,leaf_miner,leaf miner disease in brinjal,RECOMMENDED TO SPRAY TATAMIDA 1 ML PER 3 LITRE WATER,true
+brinjal,leaf_spot,leaf spot in brinjal,SPRAY COPPER OXYCHLORIDE 50% WP @ 4 GM / LIT OF WATER.,true
+brinjal,mealy_bug,"mealy bug, mealybug in brinjal",SPRAY THIAMETHOXAM 25% WG @ 1 GM / 2 LIT OF WATER.,true
+brinjal,mites,for controlling mites and leaf hopper in brinjal,Recommended to spray Spiromesifen 22.9SC @ 200ml per acre for controlling Mites and Leaf hopper in Brinjal.,true
+brinjal,mosaic_virus,tobacco mosaic virus (tmv) in brinjal,Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 60 gm per 200 litre of water per 1 acre of land or 4.5 gm in 15 liter of water.,true
+brinjal,nematode,root knot nematodes in brinjal plant,Recommended to broadcast Cartap hydrochloride 4%G @ 8kg with 20kg of sand per acre for Root knot nematodes in brinjal plant.,true
+brinjal,powdery_mildew,powdery mildew in brinjal,Recommended to spray Chlorothalonil 75%wp 30gm in 15 liters water to control Powdery mildew in brinjal,true
+brinjal,root_rot,root rot in brinjal,Recommended to soil drench Copper Oxychloride @ 600 g + Plantomycin @ 200 g in 200 litre of water per 1 acre of land(Copper Oxychloride @ 3 g + Plantomycin 1 g in 1 Litre water),true
+brinjal,shoot_borer,shoot borer in brinjal,Recommended to spray Spinosad 45 SC @ 65 ml per 200 litre of water per 1 acre of land (5 ml per 15 Litre of Water) for control of shoot borer in brinjal.,true
+brinjal,stem_borer,stem borer in brinjal,SPRAY FLUBENDIAMIDE 39.35% SC @ 1 ML / 5 LIT OF WATER.,true
+brinjal,sucking_pests,"sucking pests, sucking pest in brinjal",Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 65 g per 200 litre of water per 1 acre of land (5 g in 15 Litre water),true
+brinjal,thrips,thrips infestation in brinjal,Recommended to spray Imidacloprid 17.8 SL @ 66 ml per 200 litre of water for 1 acre of land (5 ml in 15 litre water) to control Thrips infestation in Brinjal.,true
+brinjal,weed_management,"weed management, to control post emergence weeds in brinjal",Recommended to spray Targa super 2ml in 1 litre water to control post emergence weeds in brinjal,true
+brinjal,weevil,ash weevil in brinjal plant,ASH WEEVIL IN BRINJAL PLANT = RECOMMENDED TO SPRAY NEEM OIL @ 2 ML PER 1 LITRE OF WATER,true
+brinjal,whitefly,"whitefly, white fly infestation in brinjal",Recommended to spray Marker ( Bifenthrin 10 % EC ) @ 400 ml per 200 litre of water per 1 acre of land - Non systemic & Broad spectrum in Brinjal,true
+brinjal,wilt,leaf wilt problem in brinjal when it exposes to sunlight (due temperature effect),Advise to spray biovita@15ml/15lt of water or sagarika@2ml/lt of water,true
+brinjal,yellowing_deficiency,"yellowing deficiency, micronutrient deficiency in brinjal",SPRAY GRADE 2 @ 2-3 GM/ML / LIT OF WATER.,true
+cabbage,aphids,asked about aphids in cabbage,SPRAY FIPRONIL 5 % SC @ 1ML/LIT OF WATER.,true
+cabbage,bacterial_leaf_blight,bacterial leaf blight in cabbage,advised to spray strepticyclin @ 1 grams per 10 liters water,true
+cabbage,caterpillar,caterpillar in cabbage,SPRAY NOVALURON 5.25% + INDOXACARB 4.5% SC @ 1.5 ML / LITER OF WATER .,true
+cabbage,chewing_pests,"chewing pests, sucking and chewing pest in cabbage",Recommended to spray Bajirao ( Indoxacarb 14.5 % + Acetamiprid 7.7 % sc ) @ 200 ml per 200 litre of water per 1 acre of land,true
+cabbage,collar_rot,how to control collar rot in cabbage,SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT OF WATER.,true
+cabbage,cutworm,spray in cabbage crop due to cutworm attack,FOR CUTWORM ATTACK IN CABBAGE CROP APPLY PHORATE 500GRAMS IN 1 CANAL.,true
+cabbage,damping_off,damping off in cabbage,SPRAY AZOXYSTROBIN 23% SC @ 1 ML / LITER OF WATER.,true
+cabbage,downy_mildew,downy mildew in cabbage,Recommended to spray Azoxystrobin 23%SC @ 200ml with 200 liter of water per acre for control of Downy mildew in Cabbage.,true
+cabbage,fruit_rot,"fruit rot, information control of rotting in cabbage",drenching dithane @ 25 gram + bavistin @ 5 gram per 10 liter of water,true
+cabbage,leaf_blight,"leaf blight, blight in cabbage",SPRAY AZOXYSTROBIN 8.3% + MANCOZEB 66.7% WG @ 3 GM / LITER OF WATER .,true
+cabbage,leaf_curl,leaf curl in cabbage,RECOMMENDED FOR SPRAY GRADE 5 @ 2 GM / LIT OF WATER.,true
+cabbage,leaf_spot,leaf spot in cabbage,SPRAY CHLOROTHALONIL 75% WP @ 2 GM / LIT OF WATER.,true
+cabbage,mites,"mites, mite attack in seedling of cabbage",Recommended to spray omite @ 400 ml per 200 litre of water per acre of land or Recommended to spray Canon ( Cypermethrin - 5% + Chloropyriphos - 50% ) @ 400 ml per 200 litre of water per 1 acre of land (2 ml per litre),true
+cabbage,powdery_mildew,cabbage powdery mildew,CABBAGE POWDERY MILDEW: RECOMMENDED TO SPRAY DINOCAP 200 ML PER ACRE,true
+cabbage,root_rot,root rot in cabbage,Recommended to spray Azoxystrobin 23%SC @ 1ml + Plantomycin @ 1gm with 1 liter of water for control of Root rot in Cabbage.,true
+cabbage,shoot_borer,"shoot borer, fruit borer in cabbage",SPRAY Novaluron 5.25% + Indoxacarb 4.5% w/w SC 1.5 ML / LITER WATER .,true
+cabbage,sucking_pests,"sucking pests, contol of sucking pest and yellowish leaf of cabbage",SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 3 LIT OF WATER. SPRAY CARBENDAZIM 12% + MANCOZEB 63% (75% WP) @ 2 GM / LIT OF WATER.,true
+cabbage,thrips,thrips on cabbage,thrips on cabbage - CONFIDOR 15 ML + BAVISTIN 30 GM /15 LITER WATER SPRAY,true
+cabbage,whitefly,"whitefly, farmer want to know information about how to control white fly in cabbage crop",Spray of imidaclorprid 17.8%SL 5 to 6 ml per pump.,true
+cabbage,wilt,enquired about the control measures of wilting of cabbage,Suggested to spray captan@ 2 ml per litr of water,true
+cabbage,yellowing_deficiency,"yellowing deficiency, boron deficiency in cabbage",RECOMMENDED TO SPRAY BORON 3 GM PER LITRE WATER,true
+cauliflower,aphids,"aphids, aphid attack in cauliflower",Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 65 g per 200 litre of water per 1 acre of land (5 g in 15 Litre water),true
+cauliflower,bacterial_leaf_blight,bacterial leaf blight in cauliflower-,Recommended to spray Copper oxychloride @ 500 gm (2.5 gm per litre) + plantomycin @ 200 gm (1gm per litre) per 200 liter of water to control Bacterial leaf blight in Cauliflower,true
+cauliflower,brown_rust,"brown rust, white rust in cauliflower",APPLY METALAXYL + MANCOZEB @ 30 GM / 15 LITER OF WATER FOR WHITE RUST IN CAULIFLOWER TWICE IN 7 DAYS INTERVAL.,true
+cauliflower,caterpillar,cabbage caterpillar in cauliflower,Recommended to spray Cypermethrin 5%+Chlorpyrifos 50% ec 40ml in 15 liters water to control Cabbage caterpillar in cauliflower,true
+cauliflower,chewing_pests,"chewing pests, for controlling chewing pest in cauliflower",Recommended to spray Flubendiamide 39.35SC @ 70ml per acre for controlling Chewing pest in Cauliflower.,true
+cauliflower,collar_rot,collar rot in cauliflower seedlings,Recommended to spray Amistar top 15ml in 15 liters water to control Collar rot in Cauliflower seedlings,true
+cauliflower,damping_off,damping off in cauliflower nursery,Recommended to drench the soil with Carbendazim 12% + Mancozeb 63%WP @ 30gm and Streptocycline @ 2gm per acre to control Damping off in Cauliflower nursery.,true
+cauliflower,downy_mildew,downy mildew in cauliflower,Recommended to spray Azoxystrobin 11%+Tebuconazole 18.3% SC @ 1.5ml per litre of water to control Downy mildew in Cauliflower,true
+cauliflower,fruit_rot,"fruit rot, rotting in cauliflower",Recommended to spray Amistar top (azoxystrobin + difenoconazole) @ 2 ml per 1 litre of water for Rotting in cauliflower,true
+cauliflower,leaf_blight,"leaf blight, how to control blight in cauliflower",SPRAY METALAXYL 8% + MANCOZEB 64% (72% WP) @ 2.5 GM / LIT OF WATER.,true
+cauliflower,leaf_curl,leaf curl disease problem nursery of cauliflower,Shri man ji Cauliflower ki nursery me aap Dimethoate 30% EC 02 ml / litre pani ke sath milakaar spray kare,true
+cauliflower,leaf_spot,leaf spots management in cauliflower,RECOMMENDED TO SPRAY AZOXYSTROBIN (AMISTAR) 150ML/200LIT OF WATER,true
+cauliflower,mites,farmer wants to know information about how to control of termites attack in cauliflower crop,Recommended for to control of tarmit attack in wheat crop plz drench the field with chlorpyriphos mix with 8-10 kg sand for per acre.,true
+cauliflower,nematode,nematode in cauliflower,RECOMMENDED FOR USE CARBOFURAN 3G @ 4 KG / BIGHA.,true
+cauliflower,powdery_mildew,powdery mildew in cauliflower,SPRAY TRICHODERMA VIRIDI 10 ML/LITERS OF WATER 3 TIMES AT 5 DAYS INTERVAL IN THE EVENING TIME IN THE ABSENCE OF RAIN,true
+cauliflower,root_rot,root rot in cauliflower plant,SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT OF WATER.,true
+cauliflower,shoot_borer,"shoot borer, borer in cauliflower",SPRAY FIPRONIL 5% SC @ 1 ML / LIT OF WATER. OR SPRAY SPINOSAD 45% SC @ 1 ML / 5 LIT OF WATER.,true
+cauliflower,stem_borer,tell me control of stem borer in cauliflower,SPRAY OF INDOXACARB 14.5% SC 1 ML PER LITER WATER,true
+cauliflower,sucking_pests,"sucking pests, sucking pest in cauliflower",Recommended to spray Imidacloprid 17.8 SL @ 66 ml per 200 litre of water for 1 acre of land (5 ml in 15 litre water) to control sucking pest in cauliflower.,true
+cauliflower,weed_management,"weed management, weed control in cauliflower",To control weeds in cauliflower at pre-emergence stage spray 1 liter Stomp 30 EC in 200 liters of water per acre.,true
+cauliflower,whitefly,"whitefly, diamond back moth and white fly in cauliflower",Recommended to spray Pegasus (Diafenthurion ) @ 1 ml in 1 litre of water for Diamond back moth and white fly in cauliflower,true
+cauliflower,wilt,asked about bacterial wilt of cauliflower plant,SPRAY STREPTAMYCIN SULPHET AND TETRACYCLIN HYDROXICIDE 9:1 SP ( 90:10 SP) @ 1 GM / 6 LIT OF WATER.,true
+cauliflower,yellowing_deficiency,"yellowing deficiency, nutrient deficiency in cauliflower",Nutrient deficiency in cauliflower: Recommended to spray Agromin Gold ( mixed micronutrients)@ 80 ml per 200 litre of water per acre,true
+chickpea,aphids,how to control aphids in gram crop,Information regarding how to control aphids in gram crop? Spray 100 ml. Confidor in 120 lt. of water per acre.,true
+chickpea,bacterial_leaf_blight,"bacterial leaf blight, tell me control of bacterial blight disease in gram",SPRAY OF COPPER OXICHLORIDE 45 GM + STREPTOCYCLIN 1.5 GM PER 15 LITER WATER,true
+chickpea,brown_rust,"brown rust, tell me about rust control in gram",SPRAY OF MENCOZEB 2 GM PER LITER WATER,true
+chickpea,caterpillar,caterpillars control in bengal gram,SUGGEST TO SPRAY CHLORIPYRIPHOS 2.5ML PER LIT,true
+chickpea,collar_rot,tell me about collar rot control in gram,DRENCHING OF CARBENDAZIM 1 KG PER HA IN ROOT ZONE WITH IRRIGATION,true
+chickpea,cutworm,cutworm attack at gram,Phasal par Fenvalerate 20 EC 150 ml / acre ki dar se 200 liter pani me milaker spray Karen,true
+chickpea,flower_drop,farmer wants to know how to better growth & control flower drop in bengal gram crop,Use recommended dose of amino acid 10 ml per pump.,true
+chickpea,fruit_rot,"fruit rot, rotting of gram",Spray copper oxichloride @ 2 gram in 1 litre of water,true
+chickpea,leaf_blight,leaf blight of bengal gram,RECOMMENDED FOR SPRAY MANCOZEB 75% WP @ 2.5 GM / LIT OF WATER.,true
+chickpea,leaf_curl,leaf curl in black gram,RECOMMENDED FOR SPRAY TRIZOPHOUS 2ML/ LIT WATER FOR CONTROL OF LEAF CURL IN BLACKGRAM.,true
+chickpea,leaf_spot,leaf spot in bengal gram,RECOMMENDED FOR SPRAY MANCOZEB 75% W.P. @ 2.5 GM/LT. OF WATER.,true
+chickpea,mites,"mites, tell me termite control in gram",SPRAY OF FIPROLIN 5 % 2 LITER PER HA,true
+chickpea,nematode,nematode in bengal gram,RECOMMENDED FOR APPLY CARBOFURAN 3G @ 3-4 KG /BIGHA.,true
+chickpea,powdery_mildew,powdery mildew in bengal gram,Dithane M-45 or Carbendazim at 2.5 g/lit should be sprayed.,true
+chickpea,root_rot,root rot in bengal gram plant,SPRAY MANCOZEB 75% WP @ 2.5 GM / LIT OF WATER.,true
+chickpea,shoot_borer,"shoot borer, pod borer in bengal gram",SPRAY EMAMECTIN BENZOATE 5 % SG @ 0.5 GM / 1 LIT. OF WATER.,true
+chickpea,smut,smut in gram,Propiconazole 25% EC 2 ml /litar pani ke sath spray kren,true
+chickpea,sucking_pests,"sucking pests, sucking pest infestation in bengal gram",Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 65 g per 200 litre of water per 1 acre of land (5 g in 15 Litre water) to control Sucking pest infestation in Bengal Gram,true
+chickpea,thrips,how to control thrips in gram crop,Recommended for Lambda Cyhalothrin 5% EC 120 to 150 ml at per acre.,true
+chickpea,weed_management,weed management in bengal gram,RECOMMENDED TO SPRAY PENDIMETHALIN 30% (STAMP) 1 LITRE /200 LITRES OF WATER/ ACRE (OR) RECOMMENDED TO SPRAY PENDIMETHALIN EXTRA 38.7% 700 ML /200 LITRES OF WATER ACRE,true
+chickpea,whitefly,"whitefly, white fly attaik in black gram",Imidakloprid 17.8%SL 100ml/acre/150 litre pani me milaakr spray karen,true
+chickpea,wilt,fussarium wilt in bengal gram,Fusarium Root rot Soil drenchingwith Copper oxychloride+Manacin Tebuconozole Trichoderma viride 2 Kg + FYM / Godavri Gold 90 Kg+ Nrich 10 Kg,true
+chickpea,yellowing_deficiency,"yellowing deficiency, fungus attack and nutrient deficiency on gram",SPRAY MGSO4 50 GM + UREA 100 GM + SSP 200 GM + M 45 20 GM / 15 LIT OF WATER,true
+chilli,anthracnose,chillies anthracnose,recommended for chillies anthracnose spray carbendazim 2gm/liter water,true
+chilli,aphids,"aphids, green peach aphid in chillies",Recommended to spray Fipronil 5% SC @ 400 ml per 200 litre of water per 1 acre of land / neem oil 3-5 ml per liter of water + soap powder then mix well then spray.,true
+chilli,bacterial_leaf_blight,bacterial leaf blight management in chilli,RECOMENDED TO SPRAY COPPER OXY CHLORIDE 600 GR +STREPTOCYCLINE 20 GR PER ACRE WITH 200 LIT WATER,true
+chilli,blast,leaf blast in chillies,RECOMMENDED FOR SPRAY CARBENDAZIM 12% + MANCOZEB 63% (75% WP) @ 2 GM / LIT OF WATER.,true
+chilli,brown_spot,leaf brown spot in chilli,RECOMMENDED FOR SPRAYING CHLOROTHALONIL 75% W.P @ 2GM/L OF WATER,true
+chilli,caterpillar,caterpillar management in chilli,RECOMMENDED TO SPRAY Novaluron (REMON) 300 ml/200 litres of water,true
+chilli,chewing_pests,"chewing pests, chewing pest in chillies",Recommended to spray Emamectin Benzoate 5 % SG @ 6 g per 15 Litre water to control Chewing pest in Chillies.,true
+chilli,collar_rot,collar rot in chilli,Recommended to drench the soil with Azoxystrobin 18.2% + Difenoconazole 11.4%SC @ 200ml and Strreptocyclin @ 30gm per acre to control Collar rot in Chilli.,true
+chilli,cutworm,problem of cutworms in chillies,apply phorate @ 1/2 kg per kanal for the control of cut worms in chillies.,true
+chilli,damping_off,damping off disease in chilli,Damping off disease in Chilli = Recommended to drench Copperoxychloride 50% WG @ 600 gm per 200 litre of water per 1 acre of land,true
+chilli,downy_mildew,downy mildew in chillies,SPRAY AZOXYSTROBIN 18.2% + DIFENOCONAZALE 11.4 % SC @ 1 ML / LITER OF WATER .,true
+chilli,early_blight,how to control early blight in chilli,Spray 400 gm. M-45 in 200 lt. of water per acre.,true
+chilli,flower_drop,fruit and flower drop in chillies,Recommended to spray calbor @ 400 gm per 200 litre of water with Isabion @2ml in 1 litre of water per 200 litre of water per 1 acre of land,true
+chilli,fruit_fly,chilli fruit fly management,CHILLI FRUIT FLY MANAGEMENT : RECOMMENDED TO SPRAY CARBOSULFAN 400 ML OR TRIAZOPHOS 300 ML/200 LITERS OF WATER /ACRE,true
+chilli,fruit_rot,fruit rot management in chilli,RECOMMENDED TO SPRAY PROPICONAZOLE (TILT) 200 ML/200 LITERS OF WATER/ACRE OR RECOMMENDED TO SPRAY HEXACONAZOLE + CAPTAN (TAQAT) 400 GRAMS/200 LITRES OF WATER /ACRE,true
+chilli,jassids,"jassids, to control of jassid in chilli",spray of malathion 50 e.c. 400 m.l.+80-100 ltr water /acre in chilli,true
+chilli,late_blight,late blight of chilli,ADVICE TO APPLY INDOFILL M 45 @ 2 GM / LITRE,true
+chilli,leaf_blight,leaf blight in chillies,SPRAY CARBENDAZIM 50% WP @ 1 GM / LIT OF WATER.,true
+chilli,leaf_curl,leaf curling in chillies,Recommended to spray Thiomethoxam 25% WG @ 80 gm per 200 litre of water per 1 acre of land or 6 gm in 15 liter of water.,true
+chilli,leaf_miner,leaf miner in chilli,Recommended to spray Spinosad 45 SC @ 65 ml per 200 litre of water per 1 acre of land (5 ml per 15 Litre of Water for Leaf miner in chilli,true
+chilli,leaf_spot,asked about management of leaf spot in chillies,Recommended to spray Pseudomonas fluorescens (20 gram/litre of water ),true
+chilli,mealy_bug,mealy bug management in chilli,RECOMMENDED TO SPRAY SPIROMESIFEN 200 ML/200 LITRES OF WATER /ACRE,true
+chilli,mites,"mites, mite management in chilli",RECOMMENDED TO SPRAY PROPARGITE (OMITE/SIMBA) 200 ML /200 LITRES OF WATER / ACRE,true
+chilli,mosaic_virus,"mosaic virus, how we control chilli mosaic",Recommendations given for aphids may be adopted for controlling the vector. spray of Dimethoate (Roagr) @ 30 ML./pump.. or,true
+chilli,nematode,tell me nematode control in chilli,USE CARBOFURAN 3% G 25-30 KG PER HA,true
+chilli,powdery_mildew,chilli powdery mildew control management,Recommended to spray Myclobutanil ( Index ) 150gm /200 Litres of water /acre,true
+chilli,root_rot,root rot management in chillies,RECOMENDED TO SPRAY COPPER OXY CHLORIDE 600 GR + STREPTOCYCLINE 20 GR PER ACRE WITH 200 LIT WATER,true
+chilli,shoot_borer,"shoot borer, sucking pest and borer management in chilli",RECOMMENDED TO SPRAY Quinalphos 25% EC (EKALUX) 300ml to 400ml /200 liter of water/Acre,true
+chilli,stem_borer,stem borer and die back management for chilli plant,Query: Stem borer and Die back management for Chilli plant Answer: spray Copper oxy chloride 2.5 gram /litre of water,true
+chilli,sucking_pests,"sucking pests, sucking pest control in chillies",RECOMMENDED TO SPRAY Acephate 50%+ Imidacloprid 1.8% SP (LANCER GOLD) 400GM/200 LIT OF WATER/ACRE,true
+chilli,thrips,western black thrips control in chilli,RECOMMENDED TO SPRAY PI- Keefun (Tolfenpyrad 15% EC) 400ML/ACRE (or) RECOMMENDED TO SPRAY Spinetoram 11.7% SC (DELEGATE) 180ML/ 200 LITERS OF WATER/ ACRE,true
+chilli,weed_management,weed management in chilli after 30 days after sown,no herbicides should not be sprayed,true
+chilli,weevil,weevil in chillies,RECOMMENDED FOR APPLY CHLORPYRIPHOS 10G @ 4KG / ACRE .,true
+chilli,whitefly,"whitefly, white fly in chillies",SPRAY CHLORPYRIPHOS 50% + CYPERMETHRIN 5% (55% EC) @ 1.5 ML / LIT OF WATER.,true
+chilli,wilt,wilting in chillies,Recommended to spray Copper Oxychloride 600 g + Plantomycin 200 g in 200 litre of water per 1 acre of land (Copper Oxychloride @ 45 g + Plantomycin 15 g in 15 Litre water) to control Wilting in Chillies.,true
+chilli,yellowing_deficiency,"yellowing deficiency, asked about yellowing of seedlings in chilli",Suggested to give foliar spray of 19:19:19 complex fertilizer 5 gram in one litre of water.,true
+cucumber,anthracnose,to control of anthracnose in cucucumber,SPRAY CARBENDAZIM @1GM/LIT OF WATER.,true
+cucumber,aphids,"aphids, aphid in cucumber",SPRAY ETHIPROLE 40% + IMIDACLOPRID 40% (80% WG) @ 1 GM / 3 LITER OF WATER.,true
+cucumber,blast,blast in cucumber,SPRAY NAPATHALIN ACETIC ACID 1ML/4-5 LITER OF WATER,true
+cucumber,brown_rust,"brown rust, rust in cucumber",Recommended to spray Azoxystrobin 23 SC @ 200ml with 200 liter of water per acre for control of Rust in Cucumber,true
+cucumber,brown_spot,asked about brown spot on cucumber crop leaf,SPRAY METALAXYL 8% + MANCOZEB 64% (72% WP) @ 2.5 GM / LIT OF WATER.,true
+cucumber,caterpillar,caterpillar in cucumber plants,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+cucumber,collar_rot,collar rot in cucumber,SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT OF WATER.,true
+cucumber,cutworm,cutworm in cucumber,RECOMMENDED FOR SPRAY CHLOROPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+cucumber,downy_mildew,downy mildew in cucumber plants,SPRAY CHLOROTHALONIL 75% WP @ 2 GM/LIT OF WATER.,true
+cucumber,flower_drop,the query regarding problem of flower drop in cucumber,It is advised to the farmer spray the crop with NAA ( planofix or starfix) @ 1ml in 4.5 ltrs of water.,true
+cucumber,fruit_fly,fruit fly control in cucumber,Fruit fly control in cucumber = Recommended to install poison bait ( 1 litre of water + 100 gm gur + 3 rotten banana + 2 ml malathion/2 ml dichlorovos/ 2 gm cartap hydroclohride ) @ 2-3 numbers per plant in all direction,true
+cucumber,fruit_rot,asked about management of fruit rot in cucumber,Suggested to spray Psuedomonas flourescense 20 gram per one litre of water or Pottassium phosphonate 4ml per one litre of water,true
+cucumber,gummosis,gummosis for cucumber,SPRAY COPPER OXYCHLORIDE 50% WP @ 2 GM / LIT OF WATER.,true
+cucumber,jassids,"jassids, jassid in cucumber",RECOMMENDED FOR SPRAY FIPRONIL 5% SC @ 1 ML / LIT OF WATER.,true
+cucumber,late_blight,late blight control in cucumber crop,kisan bhai aap Carbendazim 12%+ Mancozeb 63% WP 200-300 gram prati acre 200 litre pani me ghol banakar spray kare |,true
+cucumber,leaf_blight,"leaf blight, how to control blight in cucumber",SPRAY METIRAM 55% + PYRACLOSTROBIN 5% (60% WG) @ 2.5 GM / LIT OF WATER.,true
+cucumber,leaf_curl,leaf curl in cucumber,Recommended to spray Diafenthiuron 50% WP 20gm in 15 liters water to control Leaf curl in Cucumber,true
+cucumber,leaf_miner,leaf miner in cucumber,Recommended to spray Emamectin Benzoate 5%sg 15gm in 15 liters water to control Leaf Miner in Cucumber,true
+cucumber,leaf_spot,how to control leaf spot in cucumber,SPRAY MENCOZEB 64% + CYMOXANIL 8% (72% WP) @ 2.5 GM / LIT OF WATER.,true
+cucumber,mites,"mites, mite in cucumber",SPRAY FENPYROXIMATE 5% SC @ 1.5 ML / LITER OF WATER.,true
+cucumber,mosaic_virus,"mosaic virus, mosaic in cucumber",RECOMMENDED FOR SPRAY SPINOSAD 45% SC @ 1 ML / 5 LIT OF WATER.,true
+cucumber,nematode,nematode in cucumber,APPLY CARTAP HYDROCHLORIDE 4G @ 12 KG / ACRE,true
+cucumber,powdery_mildew,powdery mildew in cucumber,Recommended to spray Wettable sulphur 80 WP @ 800 gm per 200 litre of water per 1 acre of land .,true
+cucumber,root_rot,root rot in cucumber,Recommended to spray Azoxystrobin 23%SC @ 200ml with 200 liter of water per acre for control of Root rot in Cucumber.,true
+cucumber,shoot_borer,"shoot borer, for controlling fruit borer in cucumber",Recommended to spray Flubendiamide 39.35SC @ 70ml per acre for controlling Fruit borer in Cucumber.,true
+cucumber,stem_borer,stem borer in cucumber,RECOMMENDED FOR SPRAY DIMETHOATE 30% EC @ 2 ML / LIT OF WATER.,true
+cucumber,sucking_pests,"sucking pests, sucking pest of cucumber",SPRAY FLONICAMID 50 % WG @ 1 GM / 5 LIT.OF WATER.,true
+cucumber,thrips,thrips in cucumber,SPRAY ACETAMIPRID 20% SP@ 1 GM/ 3 LIT. OF WATER. GIVE 2-3 SPRAY AT 10-12 DAYS OF INTERVALS.,true
+cucumber,weed_management,weed management- cucumber,RECOMMENDED TO SPRAY PENDIMETHALIN 1 LITRE /200 LITRES OF WATER ACRE,true
+cucumber,whitefly,"whitefly, white fly in cucumber plant",SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 5 LIT OF WATER.,true
+cucumber,wilt,fussarium wilt in cucumber,Recommended to spray Ridomil gold(metalaxyl 4%+mancozeb 64%)2.5gm in 1 litre water to control Fussarium wilt in cucumber.,true
+cucumber,yellowing_deficiency,"yellowing deficiency, yellowing of leaves in cucumber",Recommended to spray Multi K (13:0:45) @ 1500 gm per 200 litre of water per 1 acre of land (100 g / 15 liter)+Dhanzyme gold @1ml per litre of water,true
+garlic,aphids,"aphids, tell me aphid control in garlic",SPRAY OF IMIDACHLOPRID 17.8% SL 0.5 ML PER LITER WATER,true
+garlic,blast,how to control blast in garlic,SPRAY METIRAM 55% + PYRACLOSTROBIN 5% (60% WG) @ 2.5 GM / LIT OF WATER.,true
+garlic,caterpillar,how to control root caterpillar in garlic,Recommended for cartap hydro chloride 7 to 10 kg at per Acer.,true
+garlic,cutworm,cutworm in garlic,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+garlic,leaf_blight,leaf blight in garlic,SPRAY TEBUCONAZOLE 50% + TRIFLOXYSTROBIN 25% (75% WG) @ 1.5 GM / 2 LIT OF WATER.,true
+garlic,leaf_curl,leaf curling and yellowing of leaves in garlic,Recommended to spray Marker ( Bifenthrin 10 % EC ) @ 400 ml per 200 litre of water per 1 acre of land - Non systemic & Broad spectrum in Garlic,true
+garlic,leaf_spot,how to control leaf spot in garlic,Control leaf spot in Garlic are spray Saaf @ 25/10 litre of water.,true
+garlic,mites,mites in garlic,RECOMMENDED FOR SPRAY SPIROMESIFEN 22.9% SC @ 1 ML / LIT OF WATER.,true
+garlic,nematode,control nematode in garlic,APPLY CARBOFURAN 3G @ 3-4 KG / BIGHA,true
+garlic,purple_blotch,purple blotch control in garlic,Spray of Ans. Tebuconazole (Folicur) @15 ml/pump,true
+garlic,root_rot,tell me root rot control in garlic,DRENCHING OF CARBENDAZIM 250 GM/BIGHA IN ROOT ZONE WITH IRRIGATION,true
+garlic,shoot_borer,"shoot borer, how to control root borer in garlic",Control root borer in garlic are drenching chlorpariphos @ 3ml/litre of water.,true
+garlic,sucking_pests,"sucking pests, sucking pest in garlic",SPRAY CHLORPYRIPHOS 50% + CYPERMETHRIN 5% (55% EC) @ 1.5 ML / LIT OF WATER.,true
+garlic,thrips,thrips in garlic,Recommended to spray Imidacloprid 17.8%sl 6ml +Neemazole 30ml in 15 liters water to control Thrips in Garlic,true
+garlic,weed_management,weed management for garlic,APPLY OXYFLUORFEN 23.5% EC 40-50 ML/BIGHA [ 1-2 DAYS AFTER TRANSPLANTING ],true
+garlic,whitefly,"whitefly, control in white fly of garlic",RECOMMENDED FOR SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 5 LIT OF WATER.,true
+garlic,yellowing_deficiency,"yellowing deficiency, tell me about yellowing controle in garlic",SPRAY OF ACEPHATE 75% SP 2 GM PER LITER WATER + MENCOJEB 2GM PAR LITAR WATER,true
+ginger,aphids,attack of leaf eating caterpillar and aphids on ginger,SPRAY - HAMALA 550 30 ML/15 LITERS OF WATER,true
+ginger,bacterial_leaf_blight,"bacterial leaf blight, bacterial blight in ginger",Recommended to spray Copper oxychloride @ 500 gm (2.5 gm per litre) + Plantomycin @ 200 gm (1gm per litre) per 200 liter of water to control bacterial blight in Ginger,true
+ginger,caterpillar,attack of leaf eating caterpillar on ginger crop,Spray Triazhophos 30 ml/15 liter water,true
+ginger,fruit_rot,"fruit rot, rotting in ginger plant",Recommended to spray SAAF (Carbendazim 12% + Mancozeb 63%) @ 400gm with 200 liter of water per acre for control of rotting in Ginger plant.,true
+ginger,leaf_blight,leaf blight in ginger,RECOMMENDED TO APPLY CHLOROTHALONIL 75%WP 2GM/1 LITRE WATER TO CONTROL LEAF BLIGHT IN GINGER.,true
+ginger,leaf_spot,leaf spot on ginger? copper oxy choloride,leaf spot on ginger =spray copper oxy choloride 30 gms 15 liter,true
+ginger,mites,"mites, farmer needs information regarding control measures of termite in ginger crop",Recommended for carbandazim + mancozeb 30 gm. 15 liter of water.,true
+ginger,powdery_mildew,powdery mildew in ginger,Recommended to spray Nativo (Tebuconazole 50% + Trifloxystrobin 25% WG) @ 100 g in 200 Litre water (8 g in 15 Litre water) in Ginger,true
+ginger,root_rot,root rot in ginger,ROOT ROT IN GINGER=SPRAY MANCOJEB 3 GRAM PER 1 LTR WATER,true
+ginger,shoot_borer,shoot borer on ginger,control of shoot borer on Ginger :- Spray Imamectin Benzoate 5 % EC 7 gm per 15 liter of water,true
+ginger,stem_borer,ginger stem borer,apply chlorpyrifos 2 ml per 1 litre of water,true
+ginger,sucking_pests,"sucking pests, sucking pest in ginger",RECOMMENDED TO SPRAY TATAMIDA 1 ML PER 3 LITRE WATER,true
+ginger,thrips,thrips on ginger,THRIPS ON GINGER - ULALA 7 GM /15 LITER WATER SPRAY,true
+ginger,weed_management,weed management in ginger,Recommended to spray pendimethalin 30 EC @ 1320 ml per 200 litre of water per acre of land in ginger,true
+ginger,wilt,attack of wilt in ginger,ATTACK OF WILT IN GINGER:-Drenching Of Mephonaxon+mancozeb 30 gm+humic Acid 30 ml/15 liter water,true
+ginger,yellowing_deficiency,"yellowing deficiency, yellowing on ginger",SPRAY BAVISTINE 30 GM + MICROLLA 30 ML/15 LITER WATER,true
+groundnut,aphids,"aphids, aphid management in groundnut","RECOMMENDED TO SPRAY FIPRONIL +IMIDACLOPRID (POLICE,LESENTA)100GM/ 200 LITER OF WATER/ ACRE",true
+groundnut,bacterial_leaf_blight,"bacterial leaf blight, tell me control of bacterial blight disease in groundnut",SPRAY OF PROPICONAZOLE 1 ML PER LITER WATER + STREPTOCYCLIN 2 GM PER 15 LITER WATER,true
+groundnut,blast,farmer need information regarding control measures of blast disease in groundnut crop,Recommended for spray hexaconazol 5% EC 400ml at per Acer.,true
+groundnut,brown_rust,"brown rust, rust:in groundnut",RECOMMENDED TO SPRAY MANCOZEB 500-600 GRAMS/200 L WATER PER ACRE,true
+groundnut,caterpillar,sucking pest and caterpillar in groundnut,SPRAY THIAMETHOXAM 25% WG @ 1 GM / 2 LIT OF WATER.,true
+groundnut,chewing_pests,"chewing pests, chewing pest in groundnut",Recommended to spray Flubendiamide 480 SC @ 65 ml per 200 litre of water per 1 acre of land (5 ml/15 litre),true
+groundnut,collar_rot,how to control collar rot in groundnut,SPRAY CARBENDAZIM 12% + MANCOZEB 63% (75% WP) @ 2 GM / LIT OF WATER.,true
+groundnut,cutworm,cutworm in groundnut,recommended for the spray : profenophos ml /lit of water,true
+groundnut,downy_mildew,downy mildew in groundnut,DOWNY MILDEW IN GROUNDNUT-SPRAY RIDOMIL MZ 2.5GRAM IN 1LIT WATER,true
+groundnut,flower_drop,flower drop in groundnut,Recommended to spray Fantac plus @ 8ml with 15 liter of water for control of Flower drop in Groundnut.,true
+groundnut,fruit_rot,"fruit rot, rotting in groundnut",Recommended to spray Copper Oxychloride 600 g + Plantomycin 200 g in 200 litre of water per 1 acre of land (Copper Oxychloride @ 3 g + Plantomycin 1 g in 1 Litre water) to control Rotting in groundnut,true
+groundnut,jassids,jassids in groundnut,RECOMMENDED TO SPRAY MONOCROTOPHOS 400 ML /200 LITERS OF WATER /ACRE,true
+groundnut,leaf_blight,"leaf blight, blight in groundnut",SPRAY METALAXYL 8% + MANCOZEB 64% (72% WP) @ 2.5 GM / LITER OF WATER.,true
+groundnut,leaf_curl,leaf curl in groundnut,SPRAY QUINALPHOS 2 ML IN 1 LITRE OF WATER FOR LEAF CURL IN GROUNDNUT,true
+groundnut,leaf_miner,how to control leaf miner in groundnut,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+groundnut,leaf_spot,groundnut leaf spot management,RECOMMENDED TO SPRAY PROPICONAZOLE (TILT) 200 ML/200 LITERS OF WATER/ACRE,true
+groundnut,mealy_bug,ask about mealy bug control informaiton in cotton and groundnut crop,Suggested: Carbaryl 50 W.P 60 gram/pump spray.,true
+groundnut,mites,"mites, groundnut termite mangement ;-",RECOMMENDED TO DRENCH CHLORPYRIFOS 2- 4 ML/1 LITRE OF WATER,true
+groundnut,nematode,ask about nematode control information in groundnut,Suggested: Carbofuran 3G dusting 6 kg/vigha in groundnut,true
+groundnut,powdery_mildew,powdery mildew and jassids in groundnut,RECOMMENDED TO SPRAY DINOCAP 200 ML /200 LITRES OF WATER / ACRE RECOMMENDED TO SPRAY DIFENTHIURON 240 GM /150 LITRES OF WATER /ACRE,true
+groundnut,root_rot,root rot in groundnut,Recommended to spray azoxystrobin 23 sc @ 200 ml per 200 litres of water for control of root rot in Groundnut,true
+groundnut,shoot_borer,tell me shoot borer control in groundnut,SPRAY OF TRIZOPHOS 40% EC 2 ML PER LITER WATER,true
+groundnut,stem_borer,stem borer control in groundnut crop,"Dear ,Apply carbofuron @ 8-10 kilogram/acre",true
+groundnut,sucking_pests,"sucking pests, sucking pest in groundnut","RECOMMENDED TO SPRAY FIPRONIL +IMIDACLOPRID (POLICE,LESENTA)100GM/ 200 LITER OF WATER/ ACRE",true
+groundnut,thrips,thrips in groundnut,Recommended for spray Fipronil 1.5 ml/ litre of water,true
+groundnut,weed_management,weed management in groundnut,RECOMMENDED TO SPRAY IMAZITAPYR + IMAZAMAX(ODISSI)-40 GRAMS/200 LITRES OF WATER/ACRE,true
+groundnut,whitefly,"whitefly, how to control white fly in groundnut crop",Spray Daiphenthuran (Pegasas) 10 to 15 gram at per pump.,true
+groundnut,wilt,bacterial wilt in groundnut,SPRAY VALIDAMYCIN 3% L @ 3 ML / LIT OF WATER.,true
+groundnut,yellowing_deficiency,"yellowing deficiency, ask about yellowing leaf of groundnut crop",Suggested: Apply Fertilizer - Ammonium sulphet 10 to 12 kg/vigha.,true
+lemon,aphids,"aphids, tell me aphid control in lemon",SPRAY OF IMIDACHLOPRID 17.8% SL 0.5 ML PER LITER WATER,true
+lemon,bacterial_leaf_blight,"bacterial leaf blight, tell me control of bacterial blight disease in lemon",SPRAY OF COPPER OXICHLORIDE 45 GM + STREPTOCYCLIN 2 GM PER 15 LITER WATER,true
+lemon,brown_spot,farmer asking query regarding control of brown spot in lemon,FOR BROWN SPOT IN LEMON: SPRAY RIDOMIL GOLD (2ML/LIT OF WATER) @ 3 SPRAY AT 5 DAYS INTERVAL IN THE EVENING TIME IN THE ABSENCE OF RAINFALL.,true
+lemon,canker,citrus canker in lemon,Recommended for spray Copper oxychloride 2gm per litre of water to control citrus canker in lemon,true
+lemon,caterpillar,leaf eating caterpillar in lemon,Recommended to spray Chloropyriphos 20 EC @ 400 ml per 200 litre of water per 1 acre of land (2 ml per litre) to control Leaf eating caterpillar in Lemon,true
+lemon,downy_mildew,downy mildew in lemon,recommended to spray ridomil-2ml/lit of water,true
+lemon,flower_drop,flower drops in lemon,SPRAY COPPER OXYCHLORIDE 50% WP @ 4 GM / LIT OF WATER.,true
+lemon,fruit_fly,fruit fly in lemon (sucking pest ),TOLD HIM TO SPRAY TRICEL 20 EC @ 2ML / L OF WATER,true
+lemon,gummosis,gummosis in lemon plant,RECOMMRNDED TO : SPRAY COPPER OXYCHLORIDE 50% WP @ 4 GM / LIT OF WATER.,true
+lemon,jassids,"jassids, tell me control of jassid in lemon",SPRAY OF IMIDACHLOPRID 17.8% SL 0.5 ML PER LITER WATER,true
+lemon,leaf_blight,"leaf blight, twig blight in lemon",Recommended to spray Copper oxychloride 50 WP @ 600 gm (3 gm per litre) for Twig blight in lemon,true
+lemon,leaf_curl,leaf curl in lemon,SPRAY SPIROMESIFEN 22.9% SC @ 1 ML / LIT OF WATER.,true
+lemon,leaf_miner,leaf miner in lemon,Recommended to spray Fipronil 5% SC @ 400 ml per 200 litre of water per 1 acre of land (2ml per lit of water) to control leaf miner in lemon.,true
+lemon,leaf_spot,leaf spot in lemon,RECOMMENDED TO SPRAY CARBENDAZIM +MANCOZEB 400 GRAMS/ 200 LITRES OF WATER /ACRE,true
+lemon,mealy_bug,mealy bug control in lemon,recommended for Spray profenophos 2 ml + acephate 2 g/ lit of water,true
+lemon,mites,mites infestation in lemon,Recommended to spray Fipronil 5% SC @ 400 ml per 200 litre of water per 1 acre of land (30ml in 15 litre water) to control Mites infestation in Lemon,true
+lemon,root_rot,how to control root rot in lemon,Drenching with Bavistin @ 10 gm + Mancozeb @ 25 gm per 10 lt water per plant,true
+lemon,shoot_borer,shoot borer problem in lemon,SPRAY DIVAP 100 @ 2ML/LITRE OF WATER,true
+lemon,stem_borer,stem borer in lemon,SPRAY FIPRONIL 5 % SC @ 1ML/LIT OF WATER.,true
+lemon,sucking_pests,"sucking pests, sucking pest in lemon",SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 5 LIT OF WATER.,true
+lemon,thrips,how to control thrips in lemon crop,Spray of imidaclorprid 17.8%SL 5 to 6 ml per pump,true
+lemon,whitefly,"whitefly, white fly in lemon",RECOMMENDED TO SPRAY QUINALPHOS 25 EC 2ML/1 LITER OF WATER OR CHLORPYRIPHOS 20 EC 2ML + NEEM OIL 4ML + 1 LITER OF WATER,true
+lemon,wilt,attack of wilt on lemon,wilt on lemon-DRENCHING Redomil Gold 45 gm+humic Acid 30 ml(Mephonaxon+mancozeb)syngnt,true
+lemon,yellowing_deficiency,"yellowing deficiency, ask about yellowing leaves problem in lemon crop",Suggested: micronutrient 25 gram / pump spray,true
+maize,aphids,how to control aphids in maize,SPRAY FLONICAMID 50% WG @ 1 GM / 5 LIT OF WATER.,true
+maize,brown_rust,"brown rust, farmer needs information regarding management of rust in maize crop","For the management of Rust in Maize crop you can apply, Propiconazole 25% EC, 8-10 ml + Streptocyclin 1.5 gram per pump.",true
+maize,caterpillar,"caterpillar, maize fall armyworm management ;-",RECOMMENDED TO SPRAY Novaluron 5.25% + Emamectin benzoate 0.9% 320ML/200 LITER OF WATER/ACRE,true
+maize,chewing_pests,"chewing pests, chewing pest in maize",Recommended to spray Flubendiamide 480SC @ 70ml per acre(5ml/15liter) to control Chewing pest in Maize.,true
+maize,cutworm,cutworm in maize,It is adviced to farmer to spray SPRAY CHLORPYRIPHOS 2ml in 1 litre of water.,true
+maize,downy_mildew,farmer wants to know how to control downy mildew of maize,Spray recommended dose of Metalaxyl 35% WS 30 gram per pump.,true
+maize,flower_drop,for controlling flower drop and for better flowering & fruiting in sweetcorn,Recommended to spray Planofix @ 3ml per 15 liter of water for controlling Flower drop and for better flowering & fruiting in Sweetcorn.,true
+maize,fruit_rot,"fruit rot, rotting problem in maize",SPRAY COPPER OXY CHLORIDE @ 3 GM./LIT.OF WATER,true
+maize,leaf_blight,leaf blight in maize,SPRAY AZOXYSTROBIN 18.2 + DIFENOCONAZOLE 11.4 S.C @ 1 ML / LIT OF WATER,true
+maize,leaf_spot,cotrol of leaf spot in maize,SPRAY COPPER OXYCHLORIDE 50% WP @ 4 GM / LIT OF WATER.,true
+maize,mites,farmer need information regarding control measures of mites attack in maize crop,Recommended for Spray abamectin 5 ml at per pump or Propargite 57% EC (omite) 30 ml at per pump.,true
+maize,powdery_mildew,powdery mildew on maize,Spray Chloropyriphos 30ml + Redomil Gold 30 GM/15 Liter of Water.,true
+maize,root_rot,root rot in maize,Recommended to spray plantomycin 1gm+SAAF(Carbendazim 12%+mancozeb 63%)2gm in 1liter water to control Root rot in Maize,true
+maize,shoot_borer,"shoot borer, cob borer in maize",Recommended to spray Chloropyriphos 20 EC @ 800 ml per 200 litre of water per 1 acre of land to control cob borer in maize.,true
+maize,smut,attack of flag smut in maize,spray copperoxycholoride @ 3 gm / lit of water,true
+maize,stem_borer,stem borer management in maize crop,RECOMMENDED TO SPRAY CHLORANTRANILIPROLE (CORAGIN) 60 ML/150 LITRES OF WATER / ACRE,true
+maize,sucking_pests,"sucking pests, sucking pest in maize",Recommended to spray Imidacloprid 17.8 SL @ 66 ml per 200 litre of water for 1 acre of land (5 ml in 15 litre water) to control Sucking pest in Maize.,true
+maize,thrips,thrips in makka,SPRAY OF DIMETOAT 30 % 2 ML/ LITER WATER,true
+maize,weed_management,weed management in maize,RECOMMENDED FOR 20 - 25 DAYS CROP RECOMMENDED TO SPRAY Halosulfuron Methyl 75% WG (SEMPRA) -36 GR/200LIT OF WATER/ACRE RECOMMENDED TO SPRAY Bayer Laudis (TEMBOTRIONE) -115 ML /ACRE/ 200LITS OF WATER-MAIZE -20-30DAYS OLD CROP,true
+maize,whitefly,"whitefly, how to control white fly in maize crop",spray Dimethoate (Rogar) @ 30 ml/pump,true
+maize,wilt,information about wilt management in maize,RECOMMENDED TO SPRAY CARBENDAZIM 200 GRAMS/ 200 LITRES OF WATER /ACRE,true
+maize,yellowing_deficiency,"yellowing deficiency, yellowing in maize",SPRAY MICROLLA 30 ML + BAVISTIN 30 GM /15 LITER WATER.,true
+mango,anthracnose,anthracnose disease in mango,I suggested him to spray Bavistin @ 2 gram per litre of water,true
+mango,aphids,aphids in mango,SPRAY DIMETHOATE 30% EC @ 2 ML / LIT OF WATER.,true
+mango,bacterial_leaf_blight,"bacterial leaf blight, tell me control of bacterial blight disease in mango",SPRAY OF COPPER OXICHLORIDE 45 GM + STREPTOCYCLIN 2 GM PER 15 LITER WATER USE CHLOROPYRIFOS 20% EC 100 ML + 100 GRAM CARBENDAZIM PER PLANT WITH IRRIGATION,true
+mango,blast,blast problem in mango,Sulphur 80% WDG 1 gram/1 li. pani me spray kare,true
+mango,brown_rust,"brown rust, red rust in mango",Red rust in Mango - Spray copper oxychloride @ 2 gram in 1 litre of water,true
+mango,brown_spot,brown spot in leaf of mango,RECOMMENDED FOR SPRAY CARBENDAZIM 50% WP @ 1 MG / LIT OF WATER,true
+mango,canker,the control for bacterial canker in mango,Suggested to spray streptocycline 1gm/10 lit of water or copper oxychloride (blitox) @ 2gm/lit of water or carbendazin @2gm/lit of water at 10 days of intervals.,true
+mango,caterpillar,asked about control of caterpillar in mango,Suggested to spray quinalphos 1ml per litre of water,true
+mango,chewing_pests,"chewing pests, chewing pest in mango",Recommended to spray Emamectin Benzoate 5 % SG @ 80 g per 200 litre of water per 1 acre of land (6 g per 15 Litre water) in Mango,true
+mango,flower_drop,"flower drop, how to control fruit dropping in mango",SPRAY ALPHA NAPTHALENE ACETIC ACID @ 1 ML / 4.5 LIT OF WATER.,true
+mango,fruit_fly,fruit flyi in mango,RECOMMENDED TO SPRAY MALATHION (MALATHION) 400 ML /200 LITRES OF WATER / ACRE or RECOMMENDED TO SPRAY METHYL PARATHION (FOLIDOL) 400 ML / 200 LITRES OF WATER /ACRE,true
+mango,fruit_rot,fruit rot of mango,SPRAY CARBENDAZIM 12% + MANCOZEB 63% (75% WP) @ 2 GM / LIT OF WATER.,true
+mango,gall_midge,leaf gall midges management in mango,Query: Leaf gall midges management in mango Answer: spray neem oil 3 ml + sticking agent 1 ml/ litre of water,true
+mango,gummosis,gummosis in mango,Gummosis in Mango Recommended to apply Mancozeb paste after scraping the affected area,true
+mango,jassids,"jassids, ask for mango jasside",spray imidaclopride 3 ml / 10 lit water,true
+mango,leaf_blight,leaf blight in mango,Recommended to spray Copper Oxychloride 600 g + Plantomycin 200 g in 200 litre of water per 1 acre of land (Copper Oxychloride @ 45 g + Plantomycin 15 g in 15 Litre water) to control Leaf blight in mango,true
+mango,leaf_curl,leaf curl in mango,SPRAY OF ROGOR@2ML IN 1 LITER WATER,true
+mango,leaf_spot,how to control leaf spot in mango,SPRAY CARBENDAZIM 12% + MANCOZEB 63% (75% WP) @ 2 GM / LIT OF WATER.,true
+mango,mealy_bug,mealy bug in mango,Recommended to spray Dimethoate 30%ec(Rogor)30ml in 15 liters water to control Mealy bug in Mango,true
+mango,mites,"mites, termite infestation in mango plant",Recommended to spray Chloropyriphos 20 EC @ (2 ml per 1 litre of water ),true
+mango,nematode,nematode in mango,Recommended for apply carbofuran 3 - 5kg / ac,true
+mango,powdery_mildew,powdery mildew in mango,Recommended to soil drench with SAAF (Carbendazim- 12% + Mancozeb - 63% ) @ 600 g per 200 litre of water per 1 acre of land (3 g in 1 Litre water) to control powdery mildew in mango.,true
+mango,root_rot,root rot in mango,RECOMMENDED FOR SPRAY COPPER OXYCHLORIDE 50% WP @ 4 GM / LIT OF WATER.,true
+mango,shoot_borer,"shoot borer, fruit borer in mango trees",SPRAY EMAMECTIN BENZOATE 5 % SG @ 0.5 GM / 1 LITER OF WATER.,true
+mango,stem_borer,stem borer in mango,SPRAY FIPRONIL 5% SC @ 1 ML / LIT OF WATER.,true
+mango,sucking_pests,"sucking pests, ssucking pest in mango plant",SPRAY AZADIRACHTIN 1% EC(10000 PPM ) @ 3 ML / LIT OF WATER.,true
+mango,thrips,mango thrips management ;-,RECOMMENDED TO SPRAY DIMETHOATE 400 ML /200 LITRES OF WATER /ACRE,true
+mango,weed_management,"weed management, weed control in mango",RECOMMENDED SPRAY GLYPHOSATE@4ML/LIT,true
+mango,weevil,ask for leaf twisting weevil in mango,i suggest to spray quinalphos 25 ml/pump,true
+mango,whitefly,"whitefly, mango white fly",RECOMMENDED TO SPRAY THIAMETHOXAM 40 GRAMS /200 LITRES OF WATER / ACRE,true
+mango,wilt,asked about wilting in mango seedling,Suggested to apply copper oxy chloride 2 gram in one litre of water.,true
+mango,yellowing_deficiency,"yellowing deficiency, micro nutrient deficiency of mango","SPRAY GRADE 5 @ 2 GM / LIT OF WATER. [BO,ZN,MO,CU,MN ]",true
+mung_bean,anthracnose,anthracnose leaf spot in green gram,Recommended to spray Ridomil gold ( Metalaxyl-m 4% w/w + Mancozeb - 64% w/w ) @ 500 gm per 200 litre of water per 1 acre of land .,true
+mung_bean,aphids,aphids in green gram,Recommended to Thiomethoxam 25%wg +Multiplex Multineem (AZADIRACHTIN 0.03% EC)50ml in 15 liters water to control Aphids in green gram,true
+mung_bean,bacterial_leaf_blight,"bacterial leaf blight, tell me control of bacterial blight disease in green gram",SPRAY OF COPPER OXICHLORIDE 45 GM + STREPTOCYCLIN 1.5 GM PER 15 LITER WATER,true
+mung_bean,brown_rust,"brown rust, leaf rust in greengram",SPRAY METALAXYL + MANCOZEB (TATA MASTER) @ 3GM/1LIT WATER FOR LEAF RUST IN GREENGRAM,true
+mung_bean,caterpillar,caterpillar in moong,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+mung_bean,chewing_pests,"chewing pests, chewing pest in green gram",Recommended to spray Emamectin benzoate@ 6gm in 15 liter of water.,true
+mung_bean,collar_rot,collar rot in green gram,Recommended for basal drenching with Carbendazim + Mancozeb(Saaf/Sixer) 2gm per litre of water to control collar rot in Green Gram,true
+mung_bean,cutworm,tell me cutworm control in moong bean,SPRAY OF INDOXACARB 14.5% SC 1 ML PER LITER WATER,true
+mung_bean,downy_mildew,downy mildew in green gram,Recommended to spray Azoxystrobin 11%+Tebuconazole 18.3% SC @ 300ml per 200 litre of water per acre of land to control Downy mildew in green gram,true
+mung_bean,flower_drop,flower drop in green gram,Recommended to spray Alpha Naphthyl Acetic Acid 4.5% SL @ 3 ml per 15 litre of water to control flower drop in green gram,true
+mung_bean,jassids,"jassids, tell me leafhopper in moong",USE MALATHIAN 50% EC SOLUTION (2 ML PER LITER WATER) IN HOLE OF STEM,true
+mung_bean,leaf_blight,leaf blight in green gram,SPRAY PROPICONAZOLE 25% SC @ 1 ML / LIT OF WATER OR SPRAY PROPINEB 70% WP @ 3 GM / LIT OF WATER.,true
+mung_bean,leaf_curl,leaf curl in moong,Recommended to spray flonicamide 50 % wg @ 5gram/15ltr water.,true
+mung_bean,leaf_miner,green gram leaf miner management,GREEN GRAM LEAF MINER MANAGEMENT : RECOMMENDED TO SPRAY IMIDACLOPRID 60 ML /200 LITRES OF WATER / ACRE,true
+mung_bean,leaf_spot,cercospora leaf spot of moong,Recommended to spray SAAF SAAF (Carbendazim- 12% + Mancozeb - 63%) @ 600 gm 200 liter water (3 gm/ liter water ),true
+mung_bean,mites,"mites, tell me about termite control in moong",USE Fipronil 0.3% GR 12-15 KG PER HA,true
+mung_bean,mosaic_virus,"mosaic virus, yellow mosaic disease in greengram",Yellow mosaic disease in Greengram = Recommended to spray Thiomethoxam 25% WG @ 80 gm per 200 litre of water per 1 acre of land,true
+mung_bean,powdery_mildew,powdery mildew in green gram,Recommended to spray Copper Oxychloride 600 g + Plantomycin 200 g in 200 litre of water per 1 acre of land (Copper Oxychloride @ 45 g + Plantomycin 15 g in 15 Litre water) to control powdery mildew in green gram.,true
+mung_bean,root_rot,tell me root rot control in green gram,USE CARBENDAZIM 250 GM/ BHEEGA IN ROOT ZONE WITH IRRIGATION,true
+mung_bean,shoot_borer,"shoot borer, borer control in green gram",RECOMMENDED TO SPRAY Novaluron (REMON) 300 ml/200 litres of water,true
+mung_bean,stem_borer,how to control stem borer in moong,Spray 60 ml. cypermethrin in 200 lt. of water per acre.,true
+mung_bean,sucking_pests,"sucking pests, sucking pest management in green gram",RECOMMENDED TO SPRAY Thiacloprid ( ALANTO) 180-200 ML /200 LITERS OF WATER /ACRE,true
+mung_bean,thrips,thrips in moong been,SPRAY OF DIMETHOATE 30% EC 2 ML /LITER WATER,true
+mung_bean,weed_management,weed management in green gram(15 days old),Recommended to spray Quizalfop Ethyl 5% EC ( targa super ) @ 400 ml per 200 litre of water per 1 acre of land (2ml/lt of water),true
+mung_bean,whitefly,"whitefly, white fly in moong",Recommended to spray PEGASUS - Diafenthiuron 50 WP@18gm+Neem oil 1500ppm@45ml+Sticker@8ml per 15 litres of water,true
+mung_bean,wilt,wilting and leaf yellowing in greengram,Recommended to spray SAAF @ 3gm in 1 liter of water.,true
+mung_bean,yellowing_deficiency,"yellowing deficiency, yellowing of leaves in green gram (no insect and disease infestation)","NPK 19 19 19 (Water Souluble) - 100 gm in 15 lt water ( Foliar Spray), 5kg/acre (Soil Application) and after 1days spray biovita@15ml/15lt of water",true
+mustard,aphids,"aphids, aphid in mustard plant",SPRAY DIMETHOATE 30% EC @ 2 ML / LIT OF WATER.,true
+mustard,blast,blast problem in mustard,Mancozeb 75% WP 600 gram/acre 180 li. pani me spray kare,true
+mustard,brown_rust,"brown rust, rust control information about mustard crop",Sir aap Mancozeb 75%WP@ 400 -500 gram /acre ki dar se spray karen,true
+mustard,brown_spot,brown spot in mustard,spray of Carbendazim 12% + Mancozeb 63% WP 2gram /liter water,true
+mustard,caterpillar,caterpillar in mustard,SPRAY FIPRONIL 5% SC @ 1 ML / LIT OF WATER.,true
+mustard,collar_rot,how to control collar rot in mustard,SPRAY FENAMIDON 10% + MENCOZEB 50% (60% WDG) @ 2.5 GM / LIT OF WATER.,true
+mustard,downy_mildew,downy mildew in mustard,RECOMMENDED FOR SPRAY MANCOZEB 75% @ 2.5 GM/ LT. OF WATER.,true
+mustard,flower_drop,flower drop in mustard,Recommended to spray Planofix ( Alpha naphthyl acetic acid 4.5% SL ) @ 3ml per 15 litre of water for Flower drop in mustard,true
+mustard,leaf_blight,"leaf blight, blight in mustard",SPRAY CARBENDAZIM 50% WP @ 1 GM / LIT OF WATER.,true
+mustard,leaf_spot,leaf spot of mustard,SPRAY CHLOROTHALONIL 75% WP @ 2 GM / LIT OF WATER.,true
+mustard,mites,termites in mustard,Recommended to spray Chlorpyrifos 20%ec 40ml in 15 litres water to control Termites in mustard,true
+mustard,nematode,nematode in mustard field,RECOMMENDED FOR USE CARBOFURAN 3G @ 3-4 KG / BIGHA.,true
+mustard,powdery_mildew,tell me control of powdery mildew disease in mustard,SPRAY OF KERATHIAN LC 1 GRAM PER LITER WATER FOR CONTROL OF POWDERY MILDEW DISEASE IN MUSTARD,true
+mustard,root_rot,root rot in mustard,SPRAY MANCOZEB 75% WP @ 2.5 GM / LIT OF WATER.,true
+mustard,shoot_borer,"shoot borer, asked about pod borer of mustard crop",SPRAY EMAMECTIN BENZOATE 5 % SG @ 0.5 GM / LIT. OF WATER.,true
+mustard,sucking_pests,sucking pests in mustard,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+mustard,thrips,thrips in mustard,Recommended to spray Pyriproxyfen 10ec @ 2ml per litre of water for control of Thrips in Mustard,true
+mustard,weed_management,weed management in mustard,Recommended to broadcast Pendimethalin 30%EC @ 1300ml with 20kg of sand per acre for weed management in Mustard.,true
+mustard,whitefly,"whitefly, how to control white fly in mustard crop",Spray Dimethoate (Rogar) 40 ml per pump.,true
+mustard,wilt,how to control bacterial wilt in mustard,SPRAY STREPTAMYCIN SULPHATE AND TETRACYCLIN HYDROCHLORIDE 9:1 SP ( 90:10 SP) @ 1 GM / 6 LIT OF WATER.,true
+mustard,yellowing_deficiency,"yellowing deficiency, problem of yellowing of leaves in mustard",spray the crop with mancozeb or carbendazim @ 2 gms/ liter of water for the control of yellowing of leaves in mustard.,true
+okra,aphids,aphids in bhindi,Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 5 g in 15 Litre water to control Aphids in Bhindi .,true
+okra,bacterial_leaf_blight,"bacterial leaf blight, farmer ask about attack of bacterial blight on okra","For the control of bacterial blight in okra , you should spray propineb 70% 30 gram / 15 liters of water.",true
+okra,blast,blast in bhindi,RECOMMENDED TO SPRAY CARBENDAZIM (BAVISTIN) 200 GRAMS/ 200 LITRES OF WATER /ACRE,true
+okra,caterpillar,caterpillar in bhindi plant,SPRAY Novaluron 5.25% + Emamectin Benzoate 0.9% SC @ 1.5 ML / LIT OF WATER,true
+okra,chewing_pests,"chewing pests, sucking and chewing pest in bhindi",Recommended to spray Fipronil 5%SC @ 400ml with 200 liter of water per acre for control of both Sucking and Chewing pest in Bhindi.,true
+okra,collar_rot,farmer need information regards management of collar rotting of okra,For the rotting problem of Okra crop farmer can apply Tebuconazole 25.9% EC @ 250 ml/acre and mix it with 150-200 litter of water.,true
+okra,cutworm,how to control cutworm in bhindi crop,Spray Chaloropayriphos @ 3 Ml / 1 Liters of Water.,true
+okra,damping_off,damping off in okra at early stage,Recommended to spray Ridomil gold ( Metalaxyl-m 4% w/w + Mancozeb - 64% w/w ) @ 500 gm per 200 litre of water per 1 acre of land / 40 gm in 15 liter of water.,true
+okra,downy_mildew,downy mildew in bhindi,Recommended to spray Ridomil gold(metalaxyl 4%+mancozeb 64%)2.5gm in 1 litre water to control Downy mildew in bhindi,true
+okra,early_blight,bhendi early blight management,Recommended to spray 55 % Metiram + 5 % Piraclostrobin 600 gram /acrE,true
+okra,flower_drop,"flower drop, fruit drop in bhendi",Recommended to spray Planofix (Alpha Naphthyl Acetic Acid 4.5%SL) @ 3ml with 15 liter of water for control of Fruit drop in Bhendi.,true
+okra,fruit_fly,asked about attack of fruit fly on bhindi,SPRAY KARATE 20 ML/15 LITERS OF WATER (Lambdacyhalothrin ),true
+okra,fruit_rot,fruit rot management in bhindi,RECOMMENDED TO SPRAY PROPICONAZOLE 200 ML / 200 LITRES OF WATER /ACRE,true
+okra,jassids,"jassids, jassid infestation in okra",Recommended to spray Marker ( Bifenthrin 10 % EC ) @ 400 ml per 200 litre of water per 1 acre of land (30 ml in 15 Litre water),true
+okra,leaf_blight,leaf blight in bhindi,Recommended to spray Azoxystrobin 23% SC @ 200 ml in 200 Litre water per acre ( 1ml in 1 Litre water) to control Leaf blight in bhindi,true
+okra,leaf_curl,leaf curl in bhindi,Recommended to spray Diafenthiuron 50% WP(pegasus) 20gm in 15 liters water to control Leaf curl in Bhindi,true
+okra,leaf_miner,leaf miner in bhindi,SPRAY THIAMETHOXAM 25% WG @ 1 GM / 2 LIT OF WATER.,true
+okra,leaf_spot,leaf spot in bhindi,Recommended to spray Sectin(Fenamidone 10% + Mancozeb 50% WG) @ 400gm per acre (2gm/liter) to control Leaf spot in Bhindi.,true
+okra,mealy_bug,mealy bug in bhindi,SPRAY FIPRONIL 5% SC @ 1 ML / LIT OF WATER.,true
+okra,mites,"mites, termite infestation in okra field",Termite infestation in Okra field = Recommended to apply 1.5% DP @ 10 kg per 1 acre of land .,true
+okra,mosaic_virus,"mosaic virus, yellow vein mosaic disease in okra",Advised to remove infested plant and Recommended to spray Diafenthiuron 50% WP @ 240 gm per 200 litre of water per 1 acre of land (18gm per 15 litres of water)+Neem oil 1500ppm@45ml +Shampoo 1 packet per 15 litres of water.,true
+okra,nematode,root knot nematode in bhendi,recommended for Apply carbofuran 5kg + sand 20 kg/ac,true
+okra,powdery_mildew,powdery mildew management in bhindi,RECOMMENDED TO SPRAY HEXACONAZOLE (CONTAF) 400 ML /200 LITRES OF WATER / ACRE,true
+okra,root_rot,root rot in bhindi,Recommended to soil drench with SAAF (Carbendazim- 12% + Mancozeb - 63% ) @ 600 g per 200 litre of water per 1 acre of land (3 g in 1 Litre water) to control Root .,true
+okra,shoot_borer,shoot borer in okra,Recommended to apply spinosad 45 sc @ 6 ml per 15 litre of water to control the shoot borer in okra.,true
+okra,stem_borer,aphids and stem borer in bhindi,Recommended to spray Marker ( Bifenthrin 10 % EC ) @ 400 ml per 200 litre of water per 1 acre of land for Aphids and stem borer in bhindi,true
+okra,sucking_pests,sucking pests control of bhindi,SPRAY FLUBENDIAMIDE 39.35% SC @ 1 ML / 5 LIT OF WATER.,true
+okra,thrips,thrips and whitefly in bhindi,Recommended to spray Pymetrozine 50%wg (chess)7gm in 15 liters water to control Thrips and whitefly in Bhindi,true
+okra,weed_management,weed management in bhindi crop,RECOMMENDED TO SPRAY PENDIMETHALIN (STAMP) 1 LITRE /200 LITRES OF WATER ACRE,true
+okra,weevil,weevil management in bhendi,Recommended for spray Profenophos-2ml+ neem oil-3ml+ sticking agent-0.5ml/1 litre of water,true
+okra,whitefly,whitefly infestation in okra,Whitefly infestation in Okra = Recommended to spray Pyriproxifen 10% EC @ 200 ml per 200 litre of water per 1 acre of land,true
+okra,wilt,fusarium wilt in okra,Recommended to spray Copper Oxychloride 50% WG @ 600 gm in 200 liter of water per acre of land/ 3gm per liter of water.,true
+okra,yellowing_deficiency,"yellowing deficiency, nutrient deficiency in bhindi",Recommended to spray Agromin Gold(Micronutrients)@ 80 ml per 200 litre of water per acre of land (6 ml per 15 litre),true
+onion,anthracnose,how to control anthracnose/twister disease in onion,spray chlorothalonil @ 2 g/litre of water to control Anthracnose/Twister Disease in onion .,true
+onion,aphids,farmer asking about attack of aphids on onion,FOR CONTROL OF APHIDS ON ONION Spray Rogar 15ml/15 Liter of Water(Dimethoate)-Cheminova,true
+onion,bacterial_leaf_blight,bacterial leaf blight in onion,RECOMMENDED TO APPLY COPPER OXYCHLORIDE @ 2GRAM + PLANTOMYCIN @ 1GRAM /LITER WATER TO CHECK BACTERIAL LEAF BLIGHT IN ONION,true
+onion,blast,how to control blast in onion,SPRAY METIRAM 55% + PYRACLOSTROBIN 5% (60% WG) @ 2.5 GM / LIT OF WATER.,true
+onion,brown_rust,"brown rust, rust in onion crop",spray mancozeb @ 2 gm in 1 lt water,true
+onion,brown_spot,brown spot in onion,RECOMMENDED FOR SPRAY CHLOROTHALONIL 75%WP @ 2 GM /LITER OF WATER,true
+onion,caterpillar,leaf eating caterpillar in onion,Recommended to spray Chloropyriphos 50 EC @ 500 ml per 200 litre of water per 1 acre of land (40 ml in 15 litre water) to control Leaf eating caterpillar in Onion,true
+onion,chewing_pests,"chewing pests, for controlling chewing pest in onion fields",Recommended to spray Flubendiamide 480SC @ 5ml/15 liter of water with sticker for controlling Chewing pest in Onion fields.,true
+onion,collar_rot,collar rot in onion,Recommended to spray Ridomil gold ( Metalaxyl-m 4% w/w + Mancozeb - 64% w/w ) @ 600 g + Plantomycin 200g per 200 litre of water per 1 acre of land to control collar rot in onion.,true
+onion,cutworm,cutworm in onion,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+onion,damping_off,damping off in onion,spray Metalaxyl 8%+ Mancozeb 64% WP 2.5 gram/liter of water.,true
+onion,downy_mildew,downy mildew in onion,recommended for spray chlorothalanil 2 g/lit of water,true
+onion,early_blight,early blight on onion,early blight on onion - M-45 30 GM /15 LITER WATER SPRAY,true
+onion,fruit_fly,onion fruit fly management,RECOMMENDED TO SPRAY MALATHION 400 ML /200 LITRES OF WATER / ACRE,true
+onion,fruit_rot,"fruit rot, rotting of onion",ROTTING OF ONION-Spray copper oxychloride @2g/l of water,true
+onion,jassids,"jassids, tell me control of jassid in onion",SPRAY OF DIMETHOATE 30% EC 2 ML PER LITER WATER,true
+onion,leaf_blight,"leaf blight, blight in onion",SPRAY PROPICONAZOLE 25% EC @ 1.5 ML / 2 LITER OF WATER.,true
+onion,leaf_curl,asked about leaf curl in onion,spray-dimethoate 2ml/liter of water,true
+onion,leaf_spot,leaf spot in onion,SPRAY PROPICONAZOLE 25% SC @ 1.5 ML / 2 LIT OF WATER.,true
+onion,mites,"mites, mite infestation in onion",Recommended to spray chloropyriphos 50 EC + cypermethrin 5% EC @ 400 ml per 200 litre of water per 1 acre of land,true
+onion,nematode,nematode of onion,APPLY CARBOFURON 3% G @ 8-9 KG / ACARE,true
+onion,powdery_mildew,askingabout control of powdery mildew in onion,SPRAY CHLOROTHALONIL 75% WP @ 2 GM / LIT OF WATER.,true
+onion,purple_blotch,purple blotch in onion,Recommended to spray Custodia(Azoxystrobin 11% + Tebuconazole 18.3%SC) @ 250ml per acre with sticker for controlling Purple blotch in Onion.,true
+onion,root_rot,root rot in onion,SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT OF WATER.,true
+onion,shoot_borer,"shoot borer, tell me leaf borer control in onion",SPRAY OF IMIDACHLOPRID 17.8% SL 0.5 ML PER LITER WATER,true
+onion,stem_borer,farmer need information regarding control measures of stem borer in onion crop,Recommended for cartap hydro chloride 7 to 10 kg at per Acer.,true
+onion,sucking_pests,"sucking pests, sucking pest in onion",SPRAY SPIROMESIFEN 22.9% SC @ 1 ML / LIT OF WATER.,true
+onion,thrips,thrips in onion,SPRAY DIAFENTHIURON 50% WP @ 1 GM / LIT OF WATER.,true
+onion,weed_management,asked about weed management in onion,ADVISED HIM TO SPRAY OF SUGAR SOLUTION-5G/L OF WATER,true
+onion,whitefly,"whitefly, farmer need information regarding control measures of white fly attack in onion crop",Recommended for white fly attack in Capsicum crop spray Imidaclorprid 17.8%SL 5 to 6 ml per pump.,true
+onion,wilt,onion wilt management,RECOMMENDED TO SPRAY MANCOZEB (M-45) 600 GRAMS/200 LITRES OF WATER / ACRE,true
+onion,yellow_rust,the yellow rust in onion,SPRAY TILT 63 GMS IN 50 LITRES OF WATER FOR 2 KANALS,true
+onion,yellowing_deficiency,"yellowing deficiency, yellowing of leaves onion",FARMER ASKED ABOUT CONTROL OF YELLOWING OF LEAVES ONION - SPRAYING OF CARBENDIZAM 25 GRAM / 15 LITER WATER,true
+papaya,anthracnose,anthracnose disease control in papaya crop,kisan bhai aap Copper Oxychloride 50% WP 300 gram+Streptomycin 6 gram dva prati acre 180 litre pani me milakar spray kare,true
+papaya,aphids,"aphids, green peach aphid in papaya -",Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 66 gm per 200 litre of water per 1 acre of land ( 5 gram per 15 litre of water ) for control of Green peach aphid in papaya,true
+papaya,blast,blast in papaya,SPRAY MANCOZEB OR CABENDAZIM 2 GRAM/LITER OF WATER,true
+papaya,caterpillar,attack of caterpillar on papaya,Attack of Caterpillar on papaya Spray - Quinolphos 30 ml/15 liter of water.,true
+papaya,collar_rot,collar rot in papaya,SPRAY BLITOX 50 @ 2 GM PER LITER OF WATER,true
+papaya,damping_off,damping off in papaya plant,Control of Damping off in papaya : Drenching with Bavistin @ 10 gm + Mancozeb @ 25 gm per 10 lt water.,true
+papaya,downy_mildew,downy mildew in papaya,RECOMMENDED FOR SPRAY IMIDACLOPRID 17.8% SL @ 0.5 ML / LIT OF WATER.,true
+papaya,flower_drop,"flower drop, fruit drop in papaya field",SPRAY MANCOZEB 75% WP @ 2.5 GM / LIT OF WATER.,true
+papaya,fruit_fly,fruit fly in papaya,FRUIT FLY IN PAPAYA- SPRAY MALATHION 2 ML PER LIT WATER,true
+papaya,fruit_rot,fruit rot in papaya plant,SPRAY CHLOROTHALONIL 75% WP @ 2 GM / LIT OF WATER.,true
+papaya,leaf_blight,leaf blight in papaya plant,SPRAY AZOXYSTROBIN 23% SC @ 1 ML / LIT OF WATER.,true
+papaya,leaf_curl,leaf curling in papaya,SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 5 LIT OF WATER.,true
+papaya,leaf_spot,leaf spot in papaya,SPRAY METALAXYL 8% + MANCOZEB 64% (72% WP) @ 2.5 GM / LIT OF WATER.,true
+papaya,mealy_bug,mealy bug in papaya,SPRAY FIPRONIL 5% SC @ 1 ML / LIT OF WATER.,true
+papaya,mites,"mites, mite in papaya",SPRAY SPIROMESIFEN 22.9% SC @ 1 ML / LIT OF WATER.,true
+papaya,mosaic_virus,papaya mosaic virus,SPRAY PROFEX SUPER OR DIMETHOATE 20EC @2ML/L WATER. 3 SPRAY AT 3 DAYS INTERVAL.,true
+papaya,nematode,tell me nematode control in papaya,USE CARBOFURAN 3% G 40 GM PER PLANT IN ROOT ZONE,true
+papaya,powdery_mildew,powdery mildew in papaya,Recommended to spray Amistar top 15ml in 15 liters water to control Powdery mildew in papaya,true
+papaya,root_rot,tell me root rot control in papaya,USE CARBENDAZIM 2 GM PER LITTER WATER,true
+papaya,shoot_borer,"shoot borer, fruit borer in papaya",SPRAY TRIAZOPHOS 40% EC @ 1 ML/LIT. OF WATER,true
+papaya,stem_borer,stem borer in papaya,Recommended to spray Canon (Cypermethrin - 5% + Chloropyriphos - 50% ) @ 400 ml per 200 litre of water per 1 acre of land (30 ml in 15 litre water) to control stem borer in papaya.,true
+papaya,sucking_pests,"sucking pests, sucking pest of papaya",SPRAY FLONICAMID 50% WG @ 1 GM / 5 LIT OF WATER. SPRAY ALPHA NAPHTHALENE ACETIC ACID @ 1 ML / 4.5 LIT OF WATER.,true
+papaya,thrips,thrips in papaya,RECOMMENDED FOR SPRAY BUPROFEZIN 25% S.C. @ 1 ML/LIT. OF WATER,true
+papaya,whitefly,"whitefly, asked about white fly control of papaya",SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 5 LIT OF WATER.,true
+papaya,wilt,wilting of papaya,Drenching of Chloropyriphos 40 ml / 15 lit of water.,true
+papaya,yellowing_deficiency,"yellowing deficiency, yellowing of leaf in papaya",SPRAY CARBENDAZIM 12% + MANCOZEB 63% (75% WP) @ 2 GM / LIT OF WATER.,true
+pomegranate,aphids,attack of aphids on pomegranate,SPRAY- BIO 303 - 300 ML / 200 LITERS OF WATER FOR ACRE,true
+pomegranate,bacterial_leaf_blight,"bacterial leaf blight, tell me control of bacterial blight disease in pomegranate",SPRAY OF COPPER OXICHLORIDE 45 GM + STREPTOCYCLIN 1.5 GM PER 15 LITER WATER,true
+pomegranate,canker,how to control canker in pomegranate,control canker in pomegranate is Copper Oxychloride @ 600 gram/200 litre of water.,true
+pomegranate,caterpillar,attack of caterpillar in pomegranate,Spray Quinalphos (25 % EC)15 ml/ l5 liter of water,true
+pomegranate,flower_drop,nutrient management to reduce flower drop in pomegranate,Recommended to spray Mutiplex chamak @ 2g in 1 litre of water and Planofix @ 3ml in 15 litre of water .,true
+pomegranate,fruit_fly,fruit fly in pomegranate,Advised to use poison bait (1 litre of water +100gm gur +2 rotten ripe bananas+2 gm cartap hydrochloride),true
+pomegranate,fruit_rot,tell me control of fruit rot in pomegranate,SPRAY OF COPPER OXICHLORIDE 3 GM PER LITER WATER,true
+pomegranate,leaf_blight,"leaf blight, controll of blight attack on pomegranate",CONTROLL OF BLIGHT ATTACK ON POMEGRANATE - Spray Blue copper -30 gm + STRETOMYCIN 25 MILI /15 lit water,true
+pomegranate,leaf_curl,leaf curl in pomegranate,Recommended to spray Imidachloprid 17.8SL @ 5ml per 15 litres of water for control of Leaf curl in Pomegranate,true
+pomegranate,leaf_spot,pomegranate leaf spot,spray streptocyclin 0.5g + coc at 3g in 1 liter water,true
+pomegranate,mealy_bug,mealy bug in pomegranate,SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 5 LIT OF WATER.,true
+pomegranate,mites,"mites, ask about mite control information in pomegranate",Suggested: Propergite 57 % EC 40 ml/ pump spray pomegranate,true
+pomegranate,nematode,to control attack of nematode in pomegranate,APPLY 2 KG NIMBODI PEND & 30 GM THIMATE PER TREE ALSO 1 LTR NIMAZOL PER ACRE TO CONTROL ATTACK OF NEMATODE,true
+pomegranate,root_rot,root rot in pomegranate,RECOMMENDED TO DRENCH ROOT ZONE WITH COPPER OXY CHLORIDE (BLITOX)(BLUE COPPER) 3 GMs /1 LITRE OF WATER,true
+pomegranate,shoot_borer,"shoot borer, fruit borer in pomegranate",Recommended to spray Emamectin Benzoate 5 % SG @ 80 g per 200 litre of water per 1 acre of land (6 g per 15 Litre water) to control Fruit borer in Pomegranate,true
+pomegranate,stem_borer,attack of stem borer on pomegranate,stem borer on pomegranate - You can spray dichlorovos-250 ml/ acre,true
+pomegranate,sucking_pests,"sucking pests, farmer wants to know information about how to control sucking pest in pomegranate crop",Recommended for spray imedachlorprid @5-7 ml/pump,true
+pomegranate,thrips,asked about thrips in pomegranate,thrips in pomegranate - spray spinosad 2.5 ml / 10 lit water,true
+pomegranate,whitefly,attack of whitefly on pomegranate,spray actra 5gm + M-45 30gm / 15 liter of water for controlling whitefly on pomegranate,true
+pomegranate,wilt,pomegranate ( grubs & wilt ),RECOMMENDED TO SPRAY PROPICONAZOLE (TILT) 200 ML/200 LITERS OF WATER/ACRE RECOMMENDED TO SPRAY CHLORPYRIFOS (CORABAN/PREDATOR) 500 ML/200 LITRES OF WATER / ACRE,true
+pomegranate,yellowing_deficiency,"yellowing deficiency, micro nutrient deficiency of pomegranate","SPRAY GRADE 5 @ 2 GM / LIT OF WATER. [BO,ZN,MO,CU,MN ]",true
+potato,bacterial_leaf_blight,"bacterial leaf blight, tell me bacterial blight disease control in potato",SPRAY OF COPPER OXICHLORIDE 45 GM + STREPTOCYCLIN 2 GM PER 15 LITER WATER,true
+potato,blast,blast problem in potato,Mancozeb 75% WP 600 gram/acre 180 li. pani me spray kare,true
+potato,brown_rust,"brown rust, attack of rust on potato",spray of abacin 5 ml or profex super 30 ml + folicure 8 ml per pump on potato,true
+potato,brown_spot,brown spot in potato,spray of Carbendazim 12% + Mancozeb 63% WP 2gram /liter water,true
+potato,caterpillar,caterpillar in potato,SPRAY FLUBENDIAMIDE 39.35% SC @ 1 ML / 5 LIT OF WATER.,true
+potato,chewing_pests,"chewing pests, chewing pest in potato",Recommended to broadcast Thimet 10%G (Phorate) @ 6kg with 20kg sand per acre for prevention of Chewing pest in Potato.,true
+potato,collar_rot,collar rot in potato,Recommended to drench the soil with Carbendazim 12% + Mancozeb 63%WP @ 500gm and Plantomycin @ 200gm per acre to control Collar rot in Potato.,true
+potato,cutworm,cutworm in potato plant,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+potato,downy_mildew,downy mildew in potato,DRENCH AT ROOT SPRAY COPPER OXYCLORIDE 30GM + STREPTOCYCLINE 1.5 GM IN 10 LITER OF WATER OR SPRAY RIDOMIL GOLD (MANCOZEB + METALAXYL)- 2.5 GRAM PER LITRE WATER TO CONTROL DOWNY MILDEW IN POTATO,true
+potato,fruit_rot,"fruit rot, rotting problem in potato","if there is a problem of rotting in potato, then you can spray the cupperoxychloride at 2-2.5gm / liter",true
+potato,leaf_blight,"leaf blight, blight in potato",SPRAY MENCOZEB 64% + CYMOXANIL 8% (72% WP) @ 2.5 GM / LIT OF WATER.,true
+potato,leaf_curl,leaf curl in potato,SPRAY THIAMETHOXAM 25% WG @ 1 GM / 2 LIT OF WATER,true
+potato,leaf_spot,leaf spot in potato,Recommended to spray SAAF (Carbendazim- 12% + Mancozeb - 63% ) @ 400 g per 200 litre of water per 1 acre of land (2 g in 1 Litre water) to control Leaf spot in Potato.,true
+potato,mites,"mites, mite in potato",APNI SPIROMESIFEN 22.9% SC @ 1 MILI KORE PROTI LITTER JOLLE GULLE SPRAY KARUN.,true
+potato,mosaic_virus,the control for mosaic virus in potato,"Suggested to spray Dimethoate 30 EC @2ml or Triazophos 40 EC @ 1.7 ml / lit of water ,To dress the crop with 50% Nitrogen 4 week after sowing and earth up.three irrigation should be given1st 25th days,2nd 60 days and 3rd 80 days of sowing.",true
+potato,nematode,to control nematode in potato,Recommended to apply Carbofuran 3 G 10 kg per acre to control nematode in potato,true
+potato,root_rot,controlling of root rot in potato,SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT OF WATER.,true
+potato,shoot_borer,"shoot borer, borer in potato",SPRAY FIPRONIL 5 % SC @ 1ML/LIT OF WATER. or SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+potato,smut,smut in potato,Propiconazole 25% EC 2 ml / litar pani ke sath spray kren,true
+potato,stem_borer,stem borer in potato,SPRAY DIMETHOMORPH 9% + MANCOZEB 60% (69% WP) @ 3 GM / LIT OF WATER.,true
+potato,sucking_pests,sucking pests control of potato,SPRAY IMIDACLOPRID 70 WG @ 2 GM / 15 LIT OF WATER.,true
+potato,thrips,thrips in potato,SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 5 LIT OF WATER.,true
+potato,weed_management,"weed management, how to weeds control in potato",how to weeds control in POTATO?spray 1.25liter pendamethalin in 200 liter water /acreafter and before sowing..,true
+potato,whitefly,"whitefly, white fly in potato",SPRAY ACEPHATE 50% + IMIDACLOPRID 1.8% (51.8%)SP @ 2 GM / LIT OF WATER,true
+potato,wilt,bacterial wilt in potato,SPRAY STREPTAMYCIN SULPHET AND TETRACYCLIN HYDROCLORIDE 9:1 SP ( 90:10 SP) @ 1 GM / 6 LIT OF WATER,true
+potato,yellowing_deficiency,"yellowing deficiency, micro nutrient deficiency of potato","SPRAY GRADE 2 @ 2-3 GM/ML / LIT OF WATER. [BO,ZN,MO]",true
+pumpkin,aphids,"aphids, aphid in pumpkin",Recommended to spray Fipronil 5SC (REGENT) @ 400ml with 200 liter of water per acre for control of aphid in pumpkin.,true
+pumpkin,caterpillar,farmer want to know information about how to control caterpillar in pumpkin crop,recommended for to control caterpillar in pumpkin crop spray to Emamectin benzoate 5 % 6-7 gram/pump,true
+pumpkin,chewing_pests,"chewing pests, chewing pest at 2 leaf stage of pumpkin",Recommended to apply Carbofuran 3G @ 5 gm per plant as ring methord / can spray neem oil 3-5 ml per liter of water + soap powder.,true
+pumpkin,collar_rot,how to control collar rot in pumpkin,SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT OF WATER.,true
+pumpkin,downy_mildew,downy mildew in pumpkin,SPRAY METALAXYL 8% + MANCOZEB 64% (72% WP) @ 2.5 GM / LIT OF WATER.,true
+pumpkin,flower_drop,"flower drop, fruit drop in pumpkin",Recommended to spray Diafenthiuron 50%WP @ 18gm with 15 liter of water for control of Fruit drop in Pumpkin.,true
+pumpkin,fruit_fly,fruit fly in pumpkin,SPRAY FIPRONIL 5 % SC @ 1ML/LIT OF WATER.,true
+pumpkin,fruit_rot,fruit rot in pumpkin,Recommended to spray Propiconazole 25 % EC @ 200 mL per 200 L water per acre (15 mL in 15 L water) to control Fruit rot in Pumpkin.,true
+pumpkin,jassids,"jassids, to control of jassid in pumpkin",spray of dimethoate 30 e.c. 250 m.l.+100 ltr water /acre in pumpkin,true
+pumpkin,leaf_blight,leaf blight in pumpkin,Recommended to soil drench with SAAF (Carbendazim- 12% + Mancozeb - 63% ) @ 600 g per 200 litre of water per 1 acre of land to control Leaf blight in pumpkin,true
+pumpkin,leaf_curl,leaf curl in pumpkin,Recommended Koranda 505 (Chlorpyrifos 50% and Cypermethrin 5% w/w) @ 2 ml per litre or 30 ml per 15 litre water to control for control leaf curl in pumpkin.,true
+pumpkin,leaf_miner,leaf miner and white flies in pumpkin,Recommended to spray Fipronil 5% SC @ 400 ml in 200 Litre of water per acre to control leaf miner and white flies in pumpkin,true
+pumpkin,leaf_spot,leaf spot in pumpkin,Recommended to spray Mancozeb 75 % WP @ 400 g per 200 litre of water per 1 acre of land (2gm per litre of water),true
+pumpkin,mites,"mites, mite in pumpkin",RECOMMENDED FOR SPRAY FENAZAQUIN 10% EC @ 1.5 ML / LIT OF WATER.,true
+pumpkin,mosaic_virus,mosaic virus control in pumpkin,recommended for Spray imidaclopride 0.4 ml/lit of water,true
+pumpkin,powdery_mildew,powdery mildew in pumpkin,ml propiconazole per acre to control Powdery mildew in pumpkin .,true
+pumpkin,root_rot,root rot in pumpkin,RECOMMENDED FOR SPRAY COPPER OXYCHLORIDE 50%WP @ 4 GM/LIT.OF WATER,true
+pumpkin,shoot_borer,"shoot borer, fruit borer in pumpkin plants",SPRAY EMAMECTIN BENZOATE 5 % SG @ 0.5 GM / 1 LITER OF WATER.,true
+pumpkin,stem_borer,stem borer in pumpkin,SPRAY FIPRONIL 5% SC @ 1 ML / LIT OF WATER.,true
+pumpkin,sucking_pests,"sucking pests, sucking pest in pumpkin",SPRAY IMIDACLOPRID 40% + FIPRONIL 40% (80%WG) @ 1.5 GM / 2 LITER OF WATER.,true
+pumpkin,thrips,thrips in pumpkin ml,RECOMMENDED FOR SPRAY IMIDACLOPRID 17.8% SL @ 1 ML / 5 LIT OF WATER,true
+pumpkin,weed_management,"weed management, weed control of pumpkin",bij ke jamav se pahale pendamethilin@1 litre/ acre ka 200 litre pani me ghol banakar spray kare,true
+pumpkin,whitefly,"whitefly, white fly in pumpkin",SPRAY THIAMETHOXAM 25% WG @ 1 GM / 2 LIT OF WATER.,true
+pumpkin,wilt,wilting in pumpkin,Recommended to spray Copper oxychloride 50%WP @ 3gm + Plantomycin @ 1gm with 1 liter of water for control of Wilting in Pumpkin.,true
+pumpkin,yellowing_deficiency,"yellowing deficiency, yellowing of upper leaves in pumpkin",Recommended to spray Calbor (Calcium borate) @ 2gm with 1 liter of water for control of Yellowing of upper leaves in Pumpkin.,true
+rice,aphids,"aphids, aphid and jassid infestation in paddy field",Recommended to spray Thiomethoxam 25 WG @ 80 gm per 200 litre of water per 1 acre of land (6 g per 15 litre water) to control aphid and Jassid infestation in paddy Field.,true
+rice,bacterial_leaf_blight,bacterial leaf blight in paddy,RECOMMENDED TO SPRAY STREPTOCYCLINE 20 GRAM / 200 LITRES OF WATER /ACRE,true
+rice,blast,leaf blast in paddy fiels,SPRAY TRICYCLAZOLE 75% WP @ 0.5 GM / LIT OF WATER.,true
+rice,brown_rust,"brown rust, attack of rust on rice",ATTACK OF RUST ON RICE Spray Blue copper -30 gm/15 lit water.(COPPER OXYCHLORIDE 50% WP),true
+rice,brown_spot,brown spot disease in paddy,Recommended to spray UPL SAAF (Carbendazim 12% and Mancozeb 63% WP)@400gm per 200 litres of water per acre of land (2gm per litre of water),true
+rice,caterpillar,caterpillar in paddy,SPRAY CHLORPYRIPHOS 20% EC @ 2.5 ML / LIT OF WATER.,true
+rice,chewing_pests,"chewing pests, for controlling chewing pest in paddy field",Recommended to spray Chloropyriphos 50%+Cypermethrin 5%EC @ 400ml per acre for controlling Chewing Pest in Paddy field.,true
+rice,collar_rot,collar rot in paddy,SPRAY HEXACONAZOLE 5% EC/SC @ 1.5 ML / LIT OF WATER,true
+rice,cutworm,the control measure for rice cutworm,recommended to spray Tricel 20Ec @ 2ml/lit of water 3 times at 5 days gape,true
+rice,downy_mildew,downy mildew in paddy,DOWNY MILDEW IN PADDY-APPLY MANCOZEB 2GRAM IN 1LIT WATER,true
+rice,fruit_rot,"fruit rot, bast disease and rotting disease in paddy crop",Recommended to spray broad spectrum fungicide Custodia ( azoxystrobin 11% + tebuconazole 18.3 % SC ) @ 400 ml per 200 litre of water per 1 acre of land(30ml/15lt of water),true
+rice,gall_midge,gall midge infestation in paddy,Recommended to spray Fipronil 5% SC @ 400 ml per 200 litre of water per 1 acre of land. Dose of Zinc sulphate @ 10 kg per acre of land.,true
+rice,jassids,"jassids, jassid infestation in rice",Recommended to spray Marker ( Bifenthrin 10 % EC ) @ 400 ml per 200 litre of water per 1 acre of land - Non systemic & Broad spectrum in Paddy,true
+rice,leaf_blight,"leaf blight, yellow stem borer sheath blight in paddy",SPRAY FLUBENDIAMIDE 3.5% + HEXACONAZOLE 5% WDG @ 2 GM / LITER OF WATER.,true
+rice,leaf_curl,leaf curling and whitening in paddy,RECOMMENDED FOR SPRAY SPIROMESIFEN 22.9% SC @ 1 ML / LIT OF WATER.,true
+rice,leaf_spot,brown leaf spot in paddy,SPRAY TRICYCLAZOLE 18% + MANCOZEB 62% ( 80% WP) @ 2 GM / LIT OF WATER.,true
+rice,mealy_bug,the control for mealy bug in rice field,Suggested to spray thiamethoxam @ 2.5 gm with carbendazim @ 2 gm with tetracycline 500 mg 2 tab at evening time .,true
+rice,mites,"mites, mite in paddy",SPRAY PROFENOFOS 40% + CYPERMETHRIN 4% (44% EC) @ 1 ML / LIT OF WATER,true
+rice,nematode,nematode management in rice,RECOMMENDED TO APPLY CARBOFURAN 3 G GRANULES 8-10 KG /ACRE,true
+rice,powdery_mildew,powdery mildew in rice,Recommended to spray Ridomil gold ( Metalaxyl-m 4% w/w + Mancozeb - 64% w/w ) @ 500 g per 200 litre of water per 1 acre of land (2.5 gm / 1 liter of water) in Rice,true
+rice,root_rot,root rot management in paddy,RECOMMENDED TO SPRAY ( CARBENDAZIM +MANCOZEB ) 400GM / 200 LIT OF WATER /ACRE,true
+rice,shoot_borer,"shoot borer, stemborer in paddy",Recommended to spray IFFCO Shinzen Plus Fipronil 5% SC @ 400 ml per 200 litre of water per 1 acre of land,true
+rice,smut,false smut in paddy,Recommended to spray (bumper) Propiconazole 25% EC @ 200 ml per 200 litre of water per 1 acre of land,true
+rice,stem_borer,stem borer/caterpillar control in paddy,RECOMMENDED TO SPRAY CARTAP HYDRO CHLORIDE(CALDAN)- 400 GRAMS / 200 LITRES OF WATER / ACRE,true
+rice,sucking_pests,sucking pests in paddy,RECOMMENDED TO SPRAY ACEPHATE(ARTHIN) 300 GRAMS/ 200 LITRES OF WATER / ACRE,true
+rice,thrips,thrips in paddy,Recommended to spray Buprofezin 25% SC 30ml in 15 liters water to control Thrips in Paddy,true
+rice,weed_management,post emergent weed management in paddy,Recommended to spray Whipsuper @ 300 ml + Almix @ 8 gram per 200 litre of water per acre of land to control weed from paddy field after 20 days of transplanting,true
+rice,weevil,information about control of root weevil in paddy crop,"Dear Sir for control of root weevil use of Carbofuran 3G , 8 kg/acre",true
+rice,whitefly,whitefly in paddy & cucumber,Recommended to spray Fipronil 5% SC @ 400 ml per 200 litre of water per 1 acre of land (30ml in 15 litre water),true
+rice,wilt,wilt in rice,Spray Streptomycin(1ml/5 lit of water) @ 3 sprays at 5 days interval,true
+rice,yellow_rust,yellow rustin paddy,RECOMMENDED FOR SPRAY PROPICONAZOLE 25% SC @ 1.5 ML / 2 LIT OF WATER.,true
+rice,yellowing_deficiency,"yellowing deficiency, leaf yellowing in paddy",Recommended to spray NPK (13:00:45) @ 1500 gm in 200 liter of water / 100 gm in 15 liter of water.,true
+soybean,anthracnose,anthracnose control in soybean,spray bavistin @ 15 gram /pump at 15 days interval,true
+soybean,aphids,how to control aphids in soybean crop,Spray imidaclorprid 17.8%SL 5 to 6 ml per pump.or acetamiprid 5gm/pump,true
+soybean,bacterial_leaf_blight,"bacterial leaf blight, bacterial blight control in soybean",Recommended for Bacterial blight control in soybean Application of any copper fungicides @ 30 g along with streptocyclin at the rate of 2 g /pump,true
+soybean,brown_rust,"brown rust, how to control rust in soybean crop","Spray Tricyclazol, hexacorazol, propiconazol 20-25 ml per pump and steptrocyclin 2 to 3 gram per pump",true
+soybean,caterpillar,soybean leaf eating caterpillar management ;-,RECOMMENDED TO SPRAY EMAMECTIN BENZOATE 90 GRAMS /150 LITRES OF WATER / ACRE,true
+soybean,collar_rot,farmer want to know information about how to control collar rot of soybean crop,Recommended for Spray hexacorazol 20-25 ml per pump and steptrocyclin 2 to 3 gram per pump.,true
+soybean,cutworm,how to control cutworm in soybean,SPRAY TRIAZOPHOS 40 % EC @ 1000 ml/hectare dissolve in 600 litre of water.,true
+soybean,flower_drop,"flower drop, farmer needs information regarding for any chemical use for flower and fruit dropping of soybean crop",Recommended of no chemical use for promote of flowering and fruiting of soybean crop,true
+soybean,leaf_blight,"leaf blight, blight attack on soybean",spray Redomil Gold 30 gm+humic Acid 30 ml(Mephonaxon+mancozeb)syngnt,true
+soybean,leaf_curl,"leaf curl, asked about curling of pod of soybean crop",spraying of quinolphos and coper oxy chloride,true
+soybean,leaf_spot,soybean leaf spot management,"RECOMMENDED TO SPRAY MANCOZEB (DITHANE M-45, INDOFIL M-45, MANJET) 500-600 GRAMS PER ACRE",true
+soybean,mites,how to control termites of soybean crop,Chlorpyriphos 20%ec 750 ml per acre apply mix with sand .,true
+soybean,mosaic_virus,"mosaic virus, farmer want to know information about control of yellow mosaic in soybean crop",Recommended for to control tobacco caterpillar and pod borer in soybean crops use spray Flubendiamide 39.35% SC @ 4-5 ml per pump,true
+soybean,nematode,farmer want to know information about how to control nematodes in soybean crop,recommended for to control nematodes soybean crop spray fipronil 0.3 gr carbofuron 3g 5-6 kilo gram /acre,true
+soybean,powdery_mildew,attack of powdery mildew on soybean,Spray Propineb 70% WP 45 gm/15 Liter of Water.,true
+soybean,root_rot,attack of root rot on soybean,root rot on soybean -SPRAY REDOMIL GOLD 30 GM +Humic Acid 30 ml /15 LIET WATER.,true
+soybean,shoot_borer,"shoot borer, tell me control of leaf borer in soybean",SPRAY OF PROFENOFOS 1.5 ML PER LITER WATER,true
+soybean,stem_borer,stem borer management in soybean,RECOMMENDED TO SPRAY CHLORPYRIFOS 50EC (CORABON/PREDATOR) 320 ML/200 LITRES OF WATER / ACRE (50EC - 320ML/ACRE),true
+soybean,sucking_pests,"sucking pests, farmer want to know about control of sucking pest in soybean crop",Recommended for Spray imidachloprid 17.8%SL 5 to 7 ml per pump.,true
+soybean,thrips,attack of thrips in soybean crop,APPLICATION OF SOYBEAN CROP CONTROL FOR THRIPS SPRAY SPINDOR 30 ML PER 15 LITER OF WATER,true
+soybean,weed_management,weed management in soybean,do not use herbicide in soybean in flowering stage,true
+soybean,whitefly,"whitefly, farmer want to know information about how to control white fly attack in soybean crop",control of white fly attack in soybean Spray of imidaclorprid 17.8%SL 5 to 6 ml per 16 littre of water,true
+soybean,wilt,attack of wilt in soybean,ATTACK OF WILT IN SOYBEAN:-Drenching of carbandenzim 30 gm+humic Acid 30 ml /15 liter water,true
+soybean,yellowing_deficiency,"yellowing deficiency, yellowing of soybean plants",SPRAY 13;0;45 100GM + MICROLA 40 ML / 15 LITER OF WATER FOR SOYBEAN,true
+sugarcane,aphids,"aphids, wooly aphid in sugarcane",Recommended for spray chlorpyrifos 2ml / lit,true
+sugarcane,brown_rust,"brown rust, rust disease management in sugarcane",Recommended for spray Mancozeb 2 gram / litre of water.,true
+sugarcane,caterpillar,farmer want to know information about how to control caterpillars in sugarcane crop,Monocrotophos 36 s. L. 800 ml. / hac. Rate of spray.,true
+sugarcane,fruit_rot,"fruit rot, rotting of sugarcane trash",FOR ROTTING OF SUGARCANE TRASH USE S-9 CULTURE 5 KG + 35 KG UREA + 40 KG SSP / ACRE,true
+sugarcane,jassids,"jassids, sugarcane leafhopper: pyrilla perpusilla",recommended for spray monocrotophos 2 ml / 1 litre of water,true
+sugarcane,leaf_blight,"leaf blight, blight on sugarcane",Spray Redomil Gold 30gm/15Lit of Water,true
+sugarcane,leaf_spot,leaf spot problem in sugarcane crop,spray Hexaconazole 5% (400 ml)@ 110-120 liter of water in/acre on sugarcane crop,true
+sugarcane,mealy_bug,mealy bug in sugarcane,Recommendd for spray imidacloprid 2ml+neem oil 3ml+teepol 1ml/lit of water,true
+sugarcane,mites,tell me about the control of termites in sugarcane,USE IMIDACHLOPRID 17.8% SL 1 LITER PER HA WITH IRRIGATION FOR CONTROL OF TERMITE,true
+sugarcane,mosaic_virus,"mosaic virus, mosaic of sugarcane",Spray dimethoate @ 1ml/litre of water.,true
+sugarcane,nematode,nematode in sugarcane,Recommended for apply carbofuran 3 - 5kg /acre,true
+sugarcane,root_rot,root rot problom in sugarcane,Ganne me Copper Oxychloride 50% WP 500 gram/Acre 200 liter pani ki dar se spray kare,true
+sugarcane,shoot_borer,for controlling shoot borer in sugarcane fields,Recommended to spray Fipronil 5%SC @ 600ml per acre for controlling Shoot borer in Sugarcane fields.,true
+sugarcane,smut,attack of whip smut on sugarcane,TO CONTROL ATTACK OF WHIP SMUT ON SUGARCANE - SPRAY Carbendazim 12% + Mancozeb 63% WP ) 500 GM / 200 LITERS OF WATER / ACRE .,true
+sugarcane,stem_borer,stem borer in sugarcane,SPRAY FIPRONIL 5% SC @ 1 ML / LIT OF WATER.,true
+sugarcane,sucking_pests,"sucking pests, asked about sucking pest attack on sugarcane",sucking pest attack on sugarcane: Use Thimate 4 kg / acre.,true
+sugarcane,thrips,for control of thrips in sugarcane,information regarding for control of thrips in sugarcane : spray of sprak @ 500 ml in 150 litre of water/acre.,true
+sugarcane,weed_management,weed management in sugarcane,"SPRAY 2,4 D AMINE SALT 58% SL 40 ML + SENCOR (Metribuzin 70 WP) 30 GM /15 LITERS OF WATER",true
+sugarcane,weevil,tell me about control of shoot weevil in sugarcane,SPRAY OF IMAMECTIN BENZOATE 1 GM PER 3 LITER WATER,true
+sugarcane,whitefly,"whitefly, farmer want to know information about how to control white fly in sugarcane crop",Spray Dimethoate 30 EC (Rogar) or Triazophos 30 ml per pump.,true
+sugarcane,wilt,wilt control of sugarcane crop,Kisan bhai aap Copper oxy chloride 50%WP@ 400 gram prati acre ki dar se spray karen,true
+sugarcane,yellowing_deficiency,"yellowing deficiency, asked about sugarcane leaves yellowing",give one bag ammonium sulphate and spraying of copper oxy chloride,true
+tomato,bacterial_leaf_blight,"bacterial leaf blight, tell me control of bacterial blight disease in tomato",SPRAY OF COPPER OXICHLORIDE 45 GM + STREPTOCYCLIN 2 GM PER 15 LITER WATER SPRAY OF DIMETHOATE 30% EC 2 ML PER LITER WATER,true
+tomato,blast,blast in tomato,spray Monocrotophos 2ml/liter of water,true
+tomato,brown_rust,"brown rust, rust on tomato",RUST ON TOMATO=Spray Bavistine 30gm/15liter of Water(Carbendazim 50%)BASF,true
+tomato,brown_spot,asked about brown spot on tomato leaf,SPRAY METALAXYL -M 3.3% + CHLOROTHALONIL 33.1% (36.4% SC) @ 2ML / LIT OF WATER.,true
+tomato,caterpillar,caterpillar in tomato,SPRAY THIAMETHOXAM 25% WG @ 1 GM / 2 LIT OF WATER.,true
+tomato,chewing_pests,"chewing pests, chewing pest in tomato",Recommended to spray Fipronil 5% SC @ 400 ml in 200 Litre of water per acre (30ml per 15 lit of water) to control Chewing pest in Tomato.,true
+tomato,collar_rot,collar rot in tomato,SPRAY METALAXYL 35% WS @ 4 GM / LIT OF WATER.,true
+tomato,damping_off,a query regarding control of damping off in tomato,SPRAY INDOFIL M 45 (2G/LIT OF WATER) @ 3 SPRAY AT 5 DAYS INTERVAL IN THE EVENING TIME IN THE ABSENCE OF RAINFALL.,true
+tomato,flower_drop,flower drop in tomato,Recommended to spray boom flower @ 400 ml per 200 litre of water per 1 acre of land for Flower drop in tomato,true
+tomato,fruit_fly,how to control fruit fly in tomato,control Fruit Fly in Tomato are : Spray Melathion @ 30 ml + Gud @ 100 gm /15 Liter Of water .,true
+tomato,fruit_rot,tomato fruit rot control management,RECOMMENDED TO SPRAY PROPICONAZOLE (TILT) 200 ML/200 LITERS OF WATER/ACRE,true
+tomato,jassids,"jassids, tell me control of jassid in tomato",SPRAY OF IMIDACHLOPRID 17.8% SL 0.5 ML PER LITER WATER,true
+tomato,leaf_blight,leaf blight management in tomato,RECOMMENDED TO SPRAY PROPICONAZOLE (TILT) 200 ML / 200 LITRES OF WATER /ACRE,true
+tomato,leaf_miner,serpentine leaf miner infestation in tomato plants,Recommended to spray caldan (Cartap hydrochloride 50% SP @ 400 g per 200 litre of water per 1 acre of land (2 g in 1 Litre water),true
+tomato,leaf_spot,cercospora leaf spot in tomato,Recommended to spray Azoxystrobin 23%SC @ 200ml or Carbendazim 50%WP @ 400gm with 200 liter of water per acre for control of Cercospora leaf spot in Tomato.,true
+tomato,mealy_bug,farmer want to know information about mealy bug attack in tomatocrop ? (white spider control),Spray of ethiyan 15 ml/ 16 litre of water,true
+tomato,mites,"mites, red spider mite in tomato",Recommended for spray Dicofol 2ml / litre of water,true
+tomato,mosaic_virus,"mosaic virus, tell me control of mosaic in tomato",SPRAY DAIMETHOATE 30% EC 2 ML/LITER WATER,true
+tomato,nematode,nematode infestation in tomato,Recommended to apply Thimet 10G @ 6kg per acre for control of Nematode infestation in Tomato.,true
+tomato,root_rot,root rot in tomato,Recommended to soil drench with SAAF (Carbendazim- 12% + Mancozeb - 63% ) @ 600 g per 200 litre of water per 1 acre of land (3 g in 1 Litre water) to control Root rot in Tomato,true
+tomato,scab,scab appearance on the leaves tomato,Recommended to spray Copper Oxychloride 600 g + Plantomycin 200 g in 200 litre of water per 1 acre of land (Copper Oxychloride @ 45 g + Plantomycin 15 g in 15 Litre water) in Tomato,true
+tomato,shoot_borer,"shoot borer, fruit borer in tomato",Recommended to spray Emamectin Benzoate 5%sg 6gm in 15 liters water to control Fruit borer in tomato,true
+tomato,stem_borer,farmer want to know information about how to control stem borer in tomatocrop,Apply cartap hydro chloride 7 to 10 kg at per Acer.,true
+tomato,sucking_pests,"sucking pests, sucking pest management in tomato",RECOMMENDED TO SPRAY ACETAMIPRID 40 GRAMS /200 LITRES OF WATER /ACRE,true
+tomato,thrips,farmer needs information regarding how to control sucking pest (thrips) tomato crop,Recommended for to control caterpillar in tomato crop spray to Emamectin benzoate 5 % SG 8-10 gram/pump,true
+tomato,weed_management,weed management in tomato,Recommended to spray Quizolofop ethyl 5%EC (Targa super) @ 400ml with 200 liter of water per acre for weed management in tomato.,true
+tomato,whitefly,"whitefly, white fly in tomato",Recommended to spray Neem oil garlic emulsion Mix 6 g bar soap in 100 ml of water. Add 20 ml neem oil to that.Then add 20 g crushed garlic juice.Mix thoroughly and add remaining 900 ml water,true
+tomato,wilt,wilting precaution in tomato,"Soil application - Trichoderma viride @2 kg + 30 kg compost thoroughly mixed. sprinkle water on it. At 30% humidity, cover polythene on it upto 5 days. Bleaching powder @ 15 kg per acre",true
+tomato,yellowing_deficiency,"yellowing deficiency, nutrient deficiency in tomato",recommended for apply micronutrient mixture 12.5kg/ac,true
+turmeric,caterpillar,tobacco caterpillar in turmeric,RECOMMENDED TO SPRAY EMAMECTIN BENZOATE 90 GRAMS /150 LITRES OF WATER / ACRE,true
+turmeric,fruit_rot,"fruit rot, turmeric rotting disease",spray 2g metalaxil+ mancozeb per lt of water,true
+turmeric,leaf_blight,turmeric leaf blight management,RECOMMENDED TO SPRAY Azoxystrobin 11% + Tebuconazole 18.3% SC Dosage 240- 300 ml per acre,true
+turmeric,leaf_curl,how to control leaf curl of turmeric,SPRAY SPIROMESIFEN 22.9% SC @ 1 ML / LIT OF WATER.,true
+turmeric,leaf_spot,leaf spot in turmeric,apply carbendazim 2 g / lit of water,true
+turmeric,root_rot,root rot in turmeric,RECOMMENDED TO SPRAY METALAXYL (RIDOMIL) 400 GRAMS PER ACRE,true
+turmeric,shoot_borer,shoot borer attack in turmeric,Shoot Borer Attack in turmeric- drenching with Chloropyriphos 30ml+ humic acid 30ml/ 15 lit of water,true
+turmeric,stem_borer,asked about attack stem borer on turmeric,FOR CONTROL OF Stem Borer ON TURMERIC :- Drenching of Chloropyriphos 40 ml / 15 lit of water.,true
+turmeric,sucking_pests,"sucking pests, sucking pest in turmeric",recommended to apply tatamida 1ml in 3 litres of water spray.,true
+turmeric,thrips,"thrips , leaf roller in turmeric",Recommended for spray Dimethoate 2 ml/ litre of water,true
+turmeric,weed_management,weed management in turmeric,Recommended for done hand weeding after germination,true
+turmeric,wilt,wilt on turmeric,humic acid 20 ml+ ridomil gold 25 gm+19:19:19 50 gm 15 liter water -drenching,true
+turmeric,yellowing_deficiency,"yellowing deficiency, yellowing of leaves of turmeric crop",FARMER ASKED ABOUT YELLOWING OF LEAVES OF TURMERIC CROP - SPRAYING OF 19:19:19 - 60 GRAM + MICRONUTRIENT 30 ML / 15 LITER WATER,true
+watermelon,anthracnose,anthracnose in watermelon,recommended to spray mancozeb 2 gm per litre water,true
+watermelon,aphids,watermelon aphids,recommended for Spray imidaclopride 2 ml/lit,true
+watermelon,blast,fruit blasting in watermelon,FRUIT BLASTING IN WATERMELON-SPRAY BORAX @4GM/LIT.,true
+watermelon,brown_rust,"brown rust, brusting of watermelon stem",RECOMENDED TO SPRAY BORON(BORAX) 4GM/LITER WATER TO CONTROLL BRUSTING OF WATERMELON STEM,true
+watermelon,caterpillar,caterpillar in watermelon,SPRAY FIPRONIL 5% SC @ 1 ML / LIT OF WATER.,true
+watermelon,chewing_pests,"chewing pests, chewing pest in watermelon","SPRAY CHLOROPYRIFOS + CYPERMETHRIN (ANACONDA,CANNON,NURACOMBI,COMBI-X) @ 35ML/15LIT WATER FOR CHEWING PEST IN WATERMELON",true
+watermelon,collar_rot,collar rot in watermelon,SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT,true
+watermelon,cutworm,attack of cutworm in watermelon,GIVE CHLOROPYRIPHOS 500 ML / 200 LITTER OF WATER FOR CONTROLLING CUTWORM IN WATERMELON,true
+watermelon,flower_drop,better fruit and controlof flower dropping in watermelon plant,SPRAY BORON 20 % @ 2 GRAM / LIT OF WATER,true
+watermelon,fruit_fly,for controlling fruit fly infestation in watermelon,"Recommended to place a Poison bait with 100gm Jaggery, 2 rotten banana and 2gm Cartap hydrochloride 50SP per liter water for controlling Fruit fly infestation in Watermelon.",true
+watermelon,fruit_rot,"fruit rot, rotting of watermelon roots",DRENCHING OF BLUE COPPER 500 GM + HUMIC ACID 1 LIT / ACRE. FERTILIZER 3 KG 19:19:19 + UREA 5 KG + MICROLLA 1 LIT / ACRE,true
+watermelon,leaf_blight,"leaf blight, blight in watermelon",SPRAY AZOXYSTOBIN 11.5% + MANCOZEB 30% WP @ 1.5 GRAM / LITER OF WATER OR SPRAY AZOXYSTROBIN 8.3% + MANCOZEB 66.7% WG @ 3GM/LIT OF WATER.,true
+watermelon,leaf_curl,leaf curl in watermelon,Recommended to spray Neemazole 1500ppm 50ml+pymetrozine 50%wg(chess)10gm in 15 liters water to control Leaf curl in watermelon,true
+watermelon,leaf_miner,leaf miner in watermelon,Recommended to spray Spinosad 45 SC @ 65 ml per 200 litre of water per 1 acre of land (5 ml per 15 Litre of Water) to control Leaf miner in watermelon,true
+watermelon,leaf_spot,leaf spot in watermelon-,Advised to spray Carbendazim 50WP @30gm/15 liter of water to control leaf spot in watermelon.,true
+watermelon,mites,mites infestation in watermelon,Recommended to spray Dicofol 4ml per litre of water to control Mites infestation in Watermelon,true
+watermelon,mosaic_virus,"mosaic virus, mosaic management in watermelon",Recommended for spray Dimethoate 2 ml/lit of water,true
+watermelon,nematode,nematode problem in watermelon,use of Carbofuran 3% GR @ 8-10 kg/acre.,true
+watermelon,powdery_mildew,powdery mildew in watermelon,RECOMMENDED FOR SPRAY METHYL DEMETON 2ML/L OF WATER FOR POWDERY MILDEW IN WATERMELON,true
+watermelon,root_rot,root rot in watermelon,Recommended for apply Trichoderma viride 1 kg + FYM 10 kg / ac,true
+watermelon,shoot_borer,"shoot borer, borer/caterpillar control in watermelon",RECOMMENDED TO SPRAY CHLORANTRANILIPROLE (CORAGIN) 60 ML/150 LITRES OF WATER / ACRE,true
+watermelon,stem_borer,stem borer in watermelon,recommended for spray profenophos 2ml/lit,true
+watermelon,sucking_pests,"sucking pests, watermelon sucking pest management",RECOMMENDED TO SPRAY FIPRONIL 400 ML / 200 LITRES OF WATER /ACRE,true
+watermelon,thrips,thrips in watermelon,Recommended to spray Ulala ( Flonicamid 50 % WG ) @ 65 g per 200 litre of water per 1 acre of land (5 g in 15 Litre water) for Thrips in watermelon,true
+watermelon,weed_management,"weed management, weed control in watermelon",weed control in water melon - propaquizafop 10 % @ 250 ml in 150 liter of water,true
+watermelon,whitefly,"whitefly, white fly in watermelon",Recommended to spray Pyriproxyfen 10ec @ 2ml per litre of water for control of white fly in Watermelon,true
+watermelon,wilt,wilting in watermelon,Recommended to spray copper oxychloride@45gm+ Plantomycin @15gm in 15 liter of water.,true
+watermelon,yellowing_deficiency,"yellowing deficiency, tell me about yellowing controle in watermelon",SPRAY OF ACEPHATE 75% SP 2 GM PER LITER WATER + MENCOJEB 2GM PAR LITAR WATER SPRAY SOLUBLE NPK 18:18:18 GRADE 10 GM/LTR WATER,true
+wheat,aphids,how to control aphids in wheat,SPRAY THIAMETHOXAM 25% WG @ 1 GM / 2 LIT OF WATER.,true
+wheat,blast,blast problem in wheat,Carbendazim 12%+ Mancozeb 63% WP 400 gram/acre 180 li. pani me spray kare,true
+wheat,brown_rust,"brown rust, how to control stripe rust in wheat crops",apply Sulphur dusting @ 35-40 kg/ha.,true
+wheat,caterpillar,leaf eating caterpillar in wheat,SPRAY ACEPHATE 75% SP @ 1.5 GM / 2 LIT OF WATER.,true
+wheat,collar_rot,collar rot in wheat,SPRAY CARBENDAZIM @ 1 GM/ LIT WATER.,true
+wheat,leaf_blight,leaf blight in wheat,SPRAY CHLOROTHALONIL 75% WP @ 2 GM / LIT OF WATER.,true
+wheat,leaf_curl,leaf curl in wheat,"SPRAY N,P,K 13,0,45 1KG@100LTR WATER .",true
+wheat,leaf_spot,leaf spot in wheat,SPRAY CHLOROTHALONIL 75% WP @ 2 GM / LIT OF WATER.,true
+wheat,mites,"mites, how to control termite in wheat crop","Apply Regent (Fipronil) @ 5kg/acer or Fatera ( Coragen) @ 4kg/acer or 1.0% Dhanvan (T.C.) emulsion spray on soil and on mounds, after breaking or making holes in them.",true
+wheat,nematode,how to control nematodes problem in wheat,"Information regarding how to control nematodes problem in wheat? Broadcast 13 kg. carbofuran 3G per acre before sowing the crop or sowing nematode resistant ,",true
+wheat,powdery_mildew,for the control of powdery mildew disease in wheat crop,"FOR THE CONTROL OF POWDERY MILDEW DISEASE IN WHEAT CROP,SPRAY PROPICONAZOLE 25% EC(TILT)-200ML IN 200LITRE WATER PER ACRE.",true
+wheat,root_rot,root rot in wheat,SPRAY THIOPHANATE METHYL 70% WP @ 1 GM / LIT OF WATER.,true
+wheat,shoot_borer,"shoot borer, army worm and gram pod borer in wheat",control of Army wrom and Gram pod borer in wheat spray 800 ml Ekalux in 100 litre of water.,true
+wheat,smut,farmer wants to know about how to control of black smut of wheat,Recommended for Spray of propiconozol 40 ml par pump .,true
+wheat,stem_borer,to the control of stem borer in the wheat crop,SPRAY OF EKALUX[QUINALPHOS] 25EC @ 800 ML IN THE 100 LITRES OF WATER/ACRE.,true
+wheat,sucking_pests,"sucking pests, sucking pest in wheat",RECOMMENDED TO SPRAY IMIDACLOPRID 17.8%SL 5ML/15 LITRES WATER TO CONTROL SUCKING PEST IN WHEAT.,true
+wheat,thrips,wheat thrips in wheat crop,spray of Imidacloprid 17.8% SL @ 50-60 ml/acre.,true
+wheat,weed_management,information about of weed management in wheat,"Mahoday jee aap gehun ki fasal me chaudi patti aur sakari patti kharpatwar niyantran hetu sulfosulfuron 75% +Metsulfuron methyl 5% wg 16 /acre ,200 Ltr pani ke sath ghol banakar spray karen .",true
+wheat,whitefly,"whitefly, farmer want to know information about how to control white fly in wheat crop",Recommended for Spray imidaclorprid 17.8%SL 5 to 6 ml per pump.,true
+wheat,wilt,ask about wheat wilt,I suggest spray mancozeb 30 gm / pump,true
+wheat,yellow_rust,the query regarding yellow rust in wheat,It is advised to the farmer spray the crop with propiconazole @ 1ml per ltr of water and repeat it after 15 days interval stage if required,true
+wheat,yellowing_deficiency,"yellowing deficiency, yellowing of tips of 2 and a half months old wheat",the farmer was advised that this is because of frost and cold weather condition hence no spray is required.,true
