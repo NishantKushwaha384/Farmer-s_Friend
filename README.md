@@ -240,8 +240,6 @@ Farmer-s_Friend/
 ```
 
 ## Project documentation
-
-- [Project setup and usage](kheti-sathi/README.md)
 - [Architecture overview](kheti-sathi/docs/ARCHITECTURE.md)
 - [File architecture](kheti-sathi/FILE_ARCHITECTURE.md)
 - [WhatsApp setup](kheti-sathi/docs/WHATSAPP_SETUP.md)
